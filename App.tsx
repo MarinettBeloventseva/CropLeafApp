@@ -17,6 +17,7 @@ import {
   launchImageLibrary,
   type Asset,
 } from 'react-native-image-picker';
+import TfliteTest from './TfliteTest';
 
 function App() {
   const [photo, setPhoto] = useState<Asset | null>(null);
@@ -126,6 +127,7 @@ function App() {
             </View>
           )}
 
+          <TfliteTest />
           <Text style={styles.note}>
             Розпізнавання ще не підключено.
           </Text>

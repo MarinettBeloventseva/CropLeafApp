@@ -1,4 +1,4 @@
-import React, {useState} from 'react';
+import React, { useState } from 'react';
 import {
   Alert,
   Button,
@@ -18,6 +18,11 @@ import {
   type Asset,
 } from 'react-native-image-picker';
 import TfliteTest from './TfliteTest';
+import NativePhotoProcessor from './specs/NativePhotoProcessor';
+import {
+  testPhotoInference,
+  testPhotoCorners,
+} from './testPhotoInference';
 
 function App() {
   const [photo, setPhoto] = useState<Asset | null>(null);
@@ -34,18 +39,18 @@ function App() {
       const result =
         source === 'camera'
           ? await launchCamera({
-              mediaType: 'photo',
-              cameraType: 'back',
-              quality: 1,
-              saveToPhotos: false,
-              includeBase64: false,
-            })
+            mediaType: 'photo',
+            cameraType: 'back',
+            quality: 1,
+            saveToPhotos: false,
+            includeBase64: false,
+          })
           : await launchImageLibrary({
-              mediaType: 'photo',
-              selectionLimit: 1,
-              quality: 1,
-              includeBase64: false,
-            });
+            mediaType: 'photo',
+            selectionLimit: 1,
+            quality: 1,
+            includeBase64: false,
+          });
 
       if (result.didCancel) {
         return;
@@ -107,7 +112,7 @@ function App() {
           {photo?.uri ? (
             <View style={styles.preview}>
               <Image
-                source={{uri: photo.uri}}
+                source={{ uri: photo.uri }}
                 style={styles.image}
                 resizeMode="contain"
                 onError={() =>
@@ -127,6 +132,73 @@ function App() {
             </View>
           )}
 
+          <Button
+            title="Перевірити Android-модуль"
+            color="#247044"
+            onPress={async () => {
+              try {
+                const message = await NativePhotoProcessor.ping();
+                Alert.alert('Успішно', message);
+              } catch (error) {
+                Alert.alert(
+                  'Помилка',
+                  error instanceof Error ? error.message : String(error),
+                );
+              }
+            }}
+          />
+          <Button
+            title="Перевірити фото через TFLite"
+            color="#247044"
+            disabled={busy || !photo?.uri}
+            onPress={async () => {
+              const uri = photo?.uri;
+
+              if (!uri || busy) {
+                return;
+              }
+
+              setBusy(true);
+
+              try {
+                const report = await testPhotoInference(uri);
+                Alert.alert('Результат перевірки фото', report);
+              } catch (error) {
+                Alert.alert(
+                  'Помилка',
+                  error instanceof Error ? error.message : String(error),
+                );
+              } finally {
+                setBusy(false);
+              }
+            }}
+          />
+          <Button
+            title="Перевірити кути тестової картинки"
+            color="#247044"
+            disabled={busy || !photo?.uri}
+            onPress={async () => {
+              const uri = photo?.uri;
+
+              if (!uri || busy) {
+                return;
+              }
+
+              setBusy(true);
+
+              try {
+                const report = await testPhotoCorners(uri);
+                Alert.alert('Перевірка кутів', report);
+              } catch (error) {
+                Alert.alert(
+                  'Помилка',
+                  error instanceof Error ? error.message : String(error),
+                );
+              } finally {
+                setBusy(false);
+              }
+            }}
+          />
           <TfliteTest />
           <Text style={styles.note}>
             Розпізнавання ще не підключено.

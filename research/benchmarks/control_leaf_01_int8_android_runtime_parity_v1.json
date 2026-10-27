@@ -1,0 +1,81 @@
+{
+  "reportVersion": "control_leaf_01_int8_android_runtime_parity_v1",
+  "timestampUtc": "2026-10-27T20:11:51.076Z",
+  "buildMode": "release",
+  "requestedDelegates": [],
+  "runtimeThreadCount": "not_explicitly_set_in_wrapper",
+  "internalXnnpackStatus": "not_verified",
+  "fixtureVersion": "control_leaf_01_int8_input_v1",
+  "inputShape": [
+    1,
+    224,
+    224,
+    3
+  ],
+  "inputDtype": "int8",
+  "inputSource": "bundled_json_values_without_photo_processing",
+  "inputBytesSha256Declared": "1ea542c49c65f2b12cd70d2f2288ac627cd97c3f8ef8c5ffa2edfdf9ccd2d1d4",
+  "inputHashVerification": "verified_on_pc_not_recomputed_on_phone",
+  "exactInt8Reconstruction": true,
+  "modelHashVerification": "previously_verified_files_not_rehashed_on_phone",
+  "outputScale": 0.00390625,
+  "outputZeroPoint": -128,
+  "results": [
+    {
+      "modelId": "mobilenetv2_int8",
+      "rawOutputInt8": [
+        -48,
+        -88,
+        -126,
+        -1,
+        -128,
+        -128,
+        -120,
+        -128,
+        -128,
+        -128
+      ],
+      "probabilities": [
+        0.3125,
+        0.15625,
+        0.0078125,
+        0.49609375,
+        0,
+        0,
+        0.03125,
+        0,
+        0,
+        0
+      ],
+      "top1ClassId": 3
+    },
+    {
+      "modelId": "mobilenetv3small_int8",
+      "rawOutputInt8": [
+        -128,
+        -127,
+        -107,
+        105,
+        -128,
+        -128,
+        -128,
+        -128,
+        -128,
+        -128
+      ],
+      "probabilities": [
+        0,
+        0.00390625,
+        0.08203125,
+        0.91015625,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "top1ClassId": 3
+    }
+  ]
+}

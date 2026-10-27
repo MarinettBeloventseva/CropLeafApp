@@ -1,0 +1,160 @@
+{
+  "reportVersion": "control_leaf_01_int8_runtime_comparison_v1",
+  "createdAtUtc": "2026-10-27T20:16:03.822211+00:00",
+  "inputBytesSha256": "1ea542c49c65f2b12cd70d2f2288ac627cd97c3f8ef8c5ffa2edfdf9ccd2d1d4",
+  "sourceFileSha256": {
+    "control_leaf_01_int8_android_runtime_parity_v1.json": "5109ee35d9722d67f39ecd4e42abfa61f101a6c8282388c35c66ff2ba14323e7",
+    "control_leaf_01_int8_colab_20261027T200220_374012Z.json": "a9a7670df046e2b0997ef4cb1357aba2a4bfd356485a9d98dd3742420d718587",
+    "control_leaf_01_int8_input_v1.json": "45d66466b1026f8fcae7d7872c4c733d5121f9bb775e79c78ff7ae8f2b7bd31b"
+  },
+  "comparisons": [
+    {
+      "modelId": "mobilenetv2_int8",
+      "colabMode": "builtin_without_default_delegates",
+      "equalOutputElements": 5,
+      "totalOutputElements": 10,
+      "exactOutputMatch": false,
+      "sameTop1": true,
+      "maxAbsoluteProbabilityDifference": 0.10546875,
+      "meanAbsoluteProbabilityDifference": 0.02265625,
+      "maxDifferencePercentagePoints": 10.546875,
+      "androidRawOutputInt8": [
+        -48,
+        -88,
+        -126,
+        -1,
+        -128,
+        -128,
+        -120,
+        -128,
+        -128,
+        -128
+      ],
+      "colabRawOutputInt8": [
+        -67,
+        -98,
+        -127,
+        26,
+        -128,
+        -128,
+        -119,
+        -128,
+        -128,
+        -128
+      ]
+    },
+    {
+      "modelId": "mobilenetv2_int8",
+      "colabMode": "reference",
+      "equalOutputElements": 10,
+      "totalOutputElements": 10,
+      "exactOutputMatch": true,
+      "sameTop1": true,
+      "maxAbsoluteProbabilityDifference": 0.0,
+      "meanAbsoluteProbabilityDifference": 0.0,
+      "maxDifferencePercentagePoints": 0.0,
+      "androidRawOutputInt8": [
+        -48,
+        -88,
+        -126,
+        -1,
+        -128,
+        -128,
+        -120,
+        -128,
+        -128,
+        -128
+      ],
+      "colabRawOutputInt8": [
+        -48,
+        -88,
+        -126,
+        -1,
+        -128,
+        -128,
+        -120,
+        -128,
+        -128,
+        -128
+      ]
+    },
+    {
+      "modelId": "mobilenetv3small_int8",
+      "colabMode": "builtin_without_default_delegates",
+      "equalOutputElements": 7,
+      "totalOutputElements": 10,
+      "exactOutputMatch": false,
+      "sameTop1": true,
+      "maxAbsoluteProbabilityDifference": 0.04296875,
+      "meanAbsoluteProbabilityDifference": 0.008984375,
+      "maxDifferencePercentagePoints": 4.296875,
+      "androidRawOutputInt8": [
+        -128,
+        -127,
+        -107,
+        105,
+        -128,
+        -128,
+        -128,
+        -128,
+        -128,
+        -128
+      ],
+      "colabRawOutputInt8": [
+        -128,
+        -128,
+        -118,
+        116,
+        -128,
+        -128,
+        -128,
+        -128,
+        -128,
+        -128
+      ]
+    },
+    {
+      "modelId": "mobilenetv3small_int8",
+      "colabMode": "reference",
+      "equalOutputElements": 8,
+      "totalOutputElements": 10,
+      "exactOutputMatch": false,
+      "sameTop1": true,
+      "maxAbsoluteProbabilityDifference": 0.01953125,
+      "meanAbsoluteProbabilityDifference": 0.00390625,
+      "maxDifferencePercentagePoints": 1.953125,
+      "androidRawOutputInt8": [
+        -128,
+        -127,
+        -107,
+        105,
+        -128,
+        -128,
+        -128,
+        -128,
+        -128,
+        -128
+      ],
+      "colabRawOutputInt8": [
+        -128,
+        -127,
+        -112,
+        110,
+        -128,
+        -128,
+        -128,
+        -128,
+        -128,
+        -128
+      ]
+    }
+  ],
+  "limitations": [
+    "One control input; not a dataset accuracy evaluation.",
+    "Android input hash verified on PC, not recomputed on phone.",
+    "Android model files previously verified, not rehashed during this run.",
+    "Android internal delegates and thread count are not verified.",
+    "Agreement with reference does not identify Android kernel implementation.",
+    "These results do not establish the cause of the full-dataset accuracy drop."
+  ]
+}

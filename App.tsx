@@ -32,6 +32,7 @@ import {
   type LeafRecognitionResult,
 } from './recognizeLeaf';
 import { MODELS, type BenchmarkModelId } from './benchmarkModels';
+import { testInt8Parity } from './testInt8Parity';
 
 const MODEL_ORDER: BenchmarkModelId[] = [
   'mobilenetv3small_fp32',
@@ -260,6 +261,46 @@ function App() {
 
           {showResearchTools && (
             <View style={styles.researchTools}>
+              <Button
+                title="Порівняння INT8: фіксований вхід"
+                color="#247044"
+                disabled={busy}
+                onPress={async () => {
+                  if (busy) {
+                    return;
+                  }
+
+                  setBusy(true);
+
+                  try {
+                    const result = await testInt8Parity();
+
+                    Alert.alert('Перевірка INT8', result.summary, [
+                      { text: 'Закрити', style: 'cancel' },
+                      {
+                        text: 'Поділитися JSON',
+                        onPress: () => {
+                          Share.share({ message: result.json }).catch(
+                            (error: unknown) => {
+                              Alert.alert(
+                                'Помилка поширення',
+                                error instanceof Error ? error.message : String(error),
+                              );
+                            },
+                          );
+                        },
+                      },
+                    ]);
+                  } catch (error: unknown) {
+                    Alert.alert(
+                      'Помилка перевірки',
+                      error instanceof Error ? error.message : String(error),
+                    );
+                  } finally {
+                    setBusy(false);
+                  }
+                }}
+              />
               <Text style={styles.resultTitle}>Модель для розпізнавання</Text>
 
               {MODEL_ORDER.map(modelId => {

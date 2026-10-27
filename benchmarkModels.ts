@@ -5,7 +5,7 @@ declare const performance: {
   now(): number;
 };
 
-const MODELS = {
+export const MODELS = {
   mobilenetv2_fp32: {
     architecture: 'MobileNetV2',
     precision: 'FP32',
@@ -34,9 +34,31 @@ type LoadedModel = Awaited<ReturnType<typeof loadTensorflowModel>>;
 
 const modelCache = new Map<BenchmarkModelId, Promise<LoadedModel>>();
 let benchmarkRunning = false;
+export function isModelCached(modelId: BenchmarkModelId): boolean {
+  return modelCache.has(modelId);
+}
+
+export function loadSelectedModel(
+  modelId: BenchmarkModelId,
+): Promise<LoadedModel> {
+  let pendingModel = modelCache.get(modelId);
+
+  if (!pendingModel) {
+    pendingModel = loadTensorflowModel(MODELS[modelId].asset, []).catch(
+      error => {
+        modelCache.delete(modelId);
+        throw error;
+      },
+    );
+
+    modelCache.set(modelId, pendingModel);
+  }
+
+  return pendingModel;
+}
 
 // Відтворюємо округлення numpy.rint, включно з половинними значеннями.
-function roundTiesToEven(value: number): number {
+export function roundTiesToEven(value: number): number {
   const lower = Math.floor(value);
   const fraction = value - lower;
 

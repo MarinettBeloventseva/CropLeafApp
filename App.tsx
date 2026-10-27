@@ -29,9 +29,16 @@ import {
   recognizeLeaf,
   benchmarkFullPhoto,
   benchmarkFirstModelLoad,
-  LeafRecognitionResult,
+  type LeafRecognitionResult,
 } from './recognizeLeaf';
-import { benchmarkModel } from './benchmarkModels';
+import { MODELS, type BenchmarkModelId } from './benchmarkModels';
+
+const MODEL_ORDER: BenchmarkModelId[] = [
+  'mobilenetv3small_fp32',
+  'mobilenetv2_fp32',
+  'mobilenetv2_int8',
+  'mobilenetv3small_int8',
+];
 
 function App() {
   const [photo, setPhoto] = useState<Asset | null>(null);
@@ -39,6 +46,8 @@ function App() {
   const [recognitionResult, setRecognitionResult] =
     useState<LeafRecognitionResult | null>(null);
   const [showResearchTools, setShowResearchTools] = useState(false);
+  const [selectedModelId, setSelectedModelId] =
+    useState<BenchmarkModelId>('mobilenetv3small_fp32');
 
   async function selectPhoto(source: 'camera' | 'gallery') {
     if (busy) {
@@ -158,6 +167,17 @@ function App() {
           )}
 
 
+          <Text style={styles.note}>
+            Активна модель: {MODELS[selectedModelId].architecture}{' '}
+            {MODELS[selectedModelId].precision}
+          </Text>
+
+          {selectedModelId === 'mobilenetv3small_int8' && (
+            <Text style={styles.note}>
+              Експериментальна модель: під час тестування виявлено значне
+              падіння точності. Використовується для дослідницького порівняння.
+            </Text>
+          )}
           <Button
             title="Розпізнати листок"
             color="#247044"
@@ -173,7 +193,7 @@ function App() {
 
               try {
                 setRecognitionResult(null);
-                const report = await recognizeLeaf(uri);
+                const report = await recognizeLeaf(uri, selectedModelId);
                 setRecognitionResult(report);
               } catch (error) {
                 Alert.alert(
@@ -188,6 +208,7 @@ function App() {
           {recognitionResult !== null && (
             <View style={styles.resultCard}>
               <Text style={styles.resultTitle}>Прогноз моделі</Text>
+              <Text style={styles.note}>{recognitionResult.modelName}</Text>
 
               <Text style={styles.note}>Культура</Text>
               <Text style={styles.resultTitle}>
@@ -239,6 +260,38 @@ function App() {
 
           {showResearchTools && (
             <View style={styles.researchTools}>
+              <Text style={styles.resultTitle}>Модель для розпізнавання</Text>
+
+              {MODEL_ORDER.map(modelId => {
+                const config = MODELS[modelId];
+                const selected = selectedModelId === modelId;
+                const experimental = modelId === 'mobilenetv3small_int8';
+
+                return (
+                  <Button
+                    key={modelId}
+                    title={
+                      `${selected ? '✓ ' : ''}${config.architecture} ${config.precision}` +
+                      (experimental ? ' — експериментальна' : '')
+                    }
+                    color={selected ? '#247044' : '#59665C'}
+                    disabled={busy}
+                    onPress={() => {
+                      if (busy || selectedModelId === modelId) {
+                        return;
+                      }
+
+                      setSelectedModelId(modelId);
+                      setRecognitionResult(null);
+                    }}
+                  />
+                );
+              })}
+
+              <Text style={styles.note}>
+                Вибір застосовується до кнопки «Розпізнати листок».
+                Фото залишається, попередній результат очищається.
+              </Text>
               {recognitionResult !== null && (
                 <View style={styles.resultCard}>
                   <Text style={styles.resultTitle}>Останнє розпізнавання</Text>
@@ -343,7 +396,7 @@ function App() {
                 }}
               />
               <Button
-                title="Виміряти завантаження моделі"
+                title="Завантаження: MobileNetV3Small FP32"
                 color="#247044"
                 disabled={busy}
                 onPress={async () => {
@@ -383,7 +436,7 @@ function App() {
                 }}
               />
               <Button
-                title="Виміряти повну обробку фото"
+                title="Повна обробка: MobileNetV3Small FP32"
                 color="#247044"
                 disabled={busy || !photo?.uri}
                 onPress={async () => {

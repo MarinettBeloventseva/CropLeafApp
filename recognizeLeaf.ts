@@ -1,5 +1,12 @@
 import {loadTensorflowModel} from 'react-native-fast-tflite';
 import NativePhotoProcessor from './specs/NativePhotoProcessor';
+import {
+  MODELS,
+  isModelCached,
+  loadSelectedModel,
+  roundTiesToEven,
+  type BenchmarkModelId,
+} from './benchmarkModels';
 // Опис наявного глобального таймера для TypeScript.
 declare const performance: {
   now(): number;
@@ -31,6 +38,7 @@ export interface LeafPrediction {
 }
 
 export interface LeafRecognitionResult {
+  modelId: BenchmarkModelId;
   modelName: string;
   prediction: LeafPrediction;
   alternatives: LeafPrediction[];
@@ -56,53 +64,78 @@ function getModel() {
 
 export async function recognizeLeaf(
   uri: string,
+  modelId: BenchmarkModelId = 'mobilenetv3small_fp32',
 ): Promise<LeafRecognitionResult> {
-    if (
+  if (
     typeof performance === 'undefined' ||
     typeof performance.now !== 'function'
   ) {
     throw new Error('Точний таймер performance.now недоступний.');
-  }  
-  const totalStarted = performance.now();
+  }
 
-  // За послідовних викликів показує, чи модель уже запитували.
-  const firstLoad = modelPromise === null;
+  const totalStarted = performance.now();
+  const config = MODELS[modelId];
+  const isInt8 = config.precision === 'INT8';
+
+  // Для основної моделі зберігаємо наявний кеш:
+  // його також використовують попередні функції вимірювання.
+  const usesOriginalCache = modelId === 'mobilenetv3small_fp32';
+  const firstLoad = usesOriginalCache
+    ? modelPromise === null
+    : !isModelCached(modelId);
+
   const loadStarted = performance.now();
-  const model = await getModel();
+  const model = await (
+    usesOriginalCache ? getModel() : loadSelectedModel(modelId)
+  );
   const loadMs = performance.now() - loadStarted;
 
   const preparationStarted = performance.now();
   const rgb = await NativePhotoProcessor.readRgb224(uri);
 
-  if (rgb.length !== 224 * 224 * 3) {
-    throw new Error(`Некоректна кількість RGB-значень: ${rgb.length}`);
+  if (
+    rgb.length !== 224 * 224 * 3 ||
+    !rgb.every(
+      value => Number.isFinite(value) && value >= 0 && value <= 255,
+    )
+  ) {
+    throw new Error('Некоректний RGB-вхід.');
   }
 
-  for (let index = 0; index < rgb.length; index += 1) {
-    const value = rgb[index];
+  // Нормалізація входу вже вбудована у моделі.
+  const floatInput = new Float32Array(rgb);
 
-    if (!Number.isFinite(value) || value < 0 || value > 255) {
-      throw new Error(`Некоректне RGB-значення на позиції ${index}.`);
-    }
-  }
+  // Параметри обох експортованих INT8-моделей:
+  // input scale = 1, zero_point = -128.
+  const input = isInt8
+    ? Int8Array.from(floatInput, value =>
+        Math.max(-128, Math.min(127, roundTiesToEven(value - 128))),
+      )
+    : floatInput;
 
-  // Значення 0…255. Нормалізація вже всередині моделі.
-  const input = new Float32Array(rgb);
   const preparationMs = performance.now() - preparationStarted;
 
   const inferenceStarted = performance.now();
   const outputs = await model.run([input.buffer]);
   const inferenceMs = performance.now() - inferenceStarted;
 
+  const expectedBytes = isInt8 ? 10 : 40;
+
   if (
     outputs.length !== 1 ||
     !outputs[0] ||
-    outputs[0].byteLength !== 10 * 4
+    outputs[0].byteLength !== expectedBytes
   ) {
-    throw new Error('Очікується один вихід із 10 числами Float32.');
+    throw new Error(`Некоректний вихід моделі ${modelId}.`);
   }
 
-  const probabilities = Array.from(new Float32Array(outputs[0]));
+  // INT8 output scale = 1/256, zero_point = -128.
+  const probabilities = isInt8
+    ? Array.from(
+        new Int8Array(outputs[0]),
+        value => (value + 128) / 256,
+      )
+    : Array.from(new Float32Array(outputs[0]));
 
   if (
     !probabilities.every(
@@ -113,12 +146,13 @@ export async function recognizeLeaf(
   }
 
   const sum = probabilities.reduce((total, value) => total + value, 0);
+  const tolerance = isInt8 ? 10 / 256 + 0.000001 : 0.001;
 
-  if (Math.abs(sum - 1) > 0.001) {
+  if (Math.abs(sum - 1) > tolerance) {
     throw new Error(`Неочікувана сума ймовірностей: ${sum}`);
   }
 
-    const ranked: LeafPrediction[] = probabilities
+  const ranked: LeafPrediction[] = probabilities
     .map((probability, classId) => ({
       classId,
       probability,
@@ -134,7 +168,7 @@ export async function recognizeLeaf(
 
   const timingReport = [
     firstLoad
-      ? `Перше завантаження моделі: ${loadMs.toFixed(1)} мс`
+      ? `Перше завантаження в цей кеш: ${loadMs.toFixed(1)} мс`
       : `Отримання моделі з кешу: ${loadMs.toFixed(1)} мс`,
     `Підготовка фото: ${preparationMs.toFixed(1)} мс`,
     `Виклик інференсу: ${inferenceMs.toFixed(1)} мс`,
@@ -142,7 +176,8 @@ export async function recognizeLeaf(
   ].join('\n');
 
   return {
-    modelName: 'MobileNetV3Small FP32',
+    modelId,
+    modelName: `${config.architecture} ${config.precision}`,
     prediction: ranked[0],
     alternatives: ranked.slice(1, 3),
     timingReport,

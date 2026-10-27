@@ -1,11 +1,17 @@
-import React, {useRef, useState} from 'react';
-import {Button, Text, View} from 'react-native';
-import {loadTensorflowModel} from 'react-native-fast-tflite';
+import React, { useRef, useState } from 'react';
+import {
+  ActivityIndicator,
+  Pressable,
+  StyleSheet,
+  Text,
+  View,
+} from 'react-native';
+import { loadTensorflowModel } from 'react-native-fast-tflite';
 
 const testCases = [
-  {name: 'Червоний', rgb: [1, 0, 0]},
-  {name: 'Зелений', rgb: [0, 1, 0]},
-  {name: 'Змішаний', rgb: [0.25, 0.5, 0.75]},
+  { name: 'Червоний', rgb: [1, 0, 0] },
+  { name: 'Зелений', rgb: [0, 1, 0] },
+  { name: 'Змішаний', rgb: [0.25, 0.5, 0.75] },
 ];
 
 export default function TfliteTest() {
@@ -62,8 +68,8 @@ export default function TfliteTest() {
 
         lines.push(
           `${passed ? 'PASS' : 'FAIL'} — ${test.name}\n` +
-            `Очікуємо: ${test.rgb.join(', ')}\n` +
-            `Отримали: ${actual.map(value => value.toFixed(6)).join(', ')}`,
+          `Очікуємо: ${test.rgb.join(', ')}\n` +
+          `Отримали: ${actual.map((value) => value.toFixed(6)).join(', ')}`,
         );
 
         if (!passed) {
@@ -74,8 +80,7 @@ export default function TfliteTest() {
       lines.push('Усі 3 тести пройдено.');
       setReport(lines.join('\n\n'));
     } catch (error) {
-      const message =
-        error instanceof Error ? error.message : String(error);
+      const message = error instanceof Error ? error.message : String(error);
 
       setReport([...lines, `ПОМИЛКА: ${message}`].join('\n\n'));
     } finally {
@@ -85,16 +90,74 @@ export default function TfliteTest() {
   }
 
   return (
-    <View style={{gap: 12}}>
-      <Button
-        title={busy ? 'Виконується тест…' : 'Перевірити TFLite'}
+    <View style={styles.container}>
+      <Pressable
+        accessibilityRole="button"
+        accessibilityState={{ disabled: busy, busy }}
         onPress={runTests}
         disabled={busy}
-        color="#247044"
-      />
-      <Text selectable style={{fontSize: 14, lineHeight: 21, color: '#193D28'}}>
-        {report}
-      </Text>
+        style={({ pressed }) => [
+          styles.button,
+          busy && styles.disabled,
+          pressed && styles.pressed,
+        ]}
+      >
+        {busy && <ActivityIndicator color="#FFFFFF" size="small" />}
+        <Text style={styles.buttonText}>
+          {busy ? 'Виконується тест…' : 'Перевірити TFLite'}
+        </Text>
+      </Pressable>
+      <View style={styles.reportCard}>
+        <Text style={styles.reportTitle}>Перевірка тестової моделі</Text>
+        <Text style={styles.description}>
+          Три контрольні кольори · вхід 8 × 8 RGB
+        </Text>
+        <Text selectable accessibilityLiveRegion="polite" style={styles.report}>
+          {report}
+        </Text>
+      </View>
     </View>
   );
 }
+
+const styles = StyleSheet.create({
+  container: { gap: 12 },
+  button: {
+    minHeight: 52,
+    backgroundColor: '#216B50',
+    paddingHorizontal: 18,
+    paddingVertical: 15,
+    borderRadius: 17,
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    gap: 10,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  buttonText: {
+    fontSize: 15,
+    lineHeight: 21,
+    fontWeight: '700',
+    color: '#FFFFFF',
+    textAlign: 'center',
+    flexShrink: 1,
+  },
+  disabled: { opacity: 0.42 },
+  pressed: { opacity: 0.75 },
+  reportCard: {
+    padding: 22,
+    gap: 12,
+    backgroundColor: '#FFFFFF',
+    borderRadius: 24,
+    borderWidth: 1,
+    borderColor: '#DBE8DE',
+  },
+  reportTitle: {
+    fontSize: 18,
+    lineHeight: 25,
+    fontWeight: '700',
+    color: '#193E30',
+  },
+  description: { fontSize: 13, lineHeight: 20, color: '#64766B' },
+  report: { fontSize: 14, lineHeight: 22, color: '#3F584B' },
+});

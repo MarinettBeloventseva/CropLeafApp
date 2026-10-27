@@ -108,3 +108,51 @@ export async function testPhotoCorners(uri: string): Promise<string> {
     ...lines,
   ].join('\n\n');
 }
+export async function testPhotoInput224(uri: string): Promise<string> {
+  const rgb = await NativePhotoProcessor.readRgb224(uri);
+  const expectedLength = 224 * 224 * 3;
+
+  if (rgb.length !== expectedLength) {
+    throw new Error(
+      `Очікується ${expectedLength} чисел, отримано ${rgb.length}.`,
+    );
+  }
+
+  let minimum = Infinity;
+  let maximum = -Infinity;
+  let fractionalCount = 0;
+
+  for (let index = 0; index < rgb.length; index += 1) {
+    const value = rgb[index];
+
+    if (!Number.isFinite(value) || value < 0 || value > 255) {
+      throw new Error(
+        `Некоректне значення RGB на позиції ${index}: ${value}`,
+      );
+    }
+
+    minimum = Math.min(minimum, value);
+    maximum = Math.max(maximum, value);
+
+    if (!Number.isInteger(value)) {
+      fractionalCount += 1;
+    }
+  }
+
+  const input = new Float32Array(rgb);
+
+  if (input.byteLength !== 602112) {
+    throw new Error(`Неочікуваний розмір буфера: ${input.byteLength}`);
+  }
+
+  return [
+    'PASS — формат входу правильний',
+    'Форма: [1, 224, 224, 3]',
+    `Кількість чисел: ${input.length}`,
+    `Розмір Float32-буфера: ${input.byteLength} байтів`,
+    `Мінімум: ${minimum.toFixed(4)}`,
+    `Максимум: ${maximum.toFixed(4)}`,
+    `Значень із дробовою частиною: ${fractionalCount}`,
+    'Модель ще не запускалася.',
+  ].join('\n\n');
+}

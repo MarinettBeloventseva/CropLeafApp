@@ -1,0 +1,22 @@
+{
+  "benchmarkVersion": "mobilenetv3small_fp32_first_load_v1",
+  "timestampUtc": "2026-10-27T17:58:55.062Z",
+  "architecture": "MobileNetV3Small",
+  "precision": "FP32",
+  "modelFile": "mobilenetv3small_fp32.tflite",
+  "modelSha256": "7107e575d46b67ac6a10a7245db31cdff002b7098630c8e0beb68b282d4461d2",
+  "modelHashSource": "previously_verified_bundled_file",
+  "buildMode": "release",
+  "requestedDelegates": [],
+  "runtimeThreadCount": "not_explicitly_set_in_wrapper",
+  "internalXnnpackStatus": "not_verified",
+  "firstLoadInThisCache": true,
+  "processRestart": "required_by_manual_protocol_not_verified_in_code",
+  "storageCacheState": "not_cleared_or_controlled",
+  "measuredRuns": 1,
+  "timingScope": "await getModel on empty application model cache",
+  "photoProcessingIncluded": false,
+  "inferenceIncluded": false,
+  "appStartupIncluded": false,
+  "loadMs": 122.7421880364418
+}

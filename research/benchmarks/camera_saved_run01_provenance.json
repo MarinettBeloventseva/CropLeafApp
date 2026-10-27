@@ -1,0 +1,14 @@
+{
+    "provenanceVersion":  "camera_saved_run01_v1",
+    "recordedAtUtc":  "2026-10-27T17:44:31.7692336Z",
+    "photoRelativePath":  "benchmark_inputs/camera_photo_01.jpg",
+    "photoBytes":  3865083,
+    "photoSha256":  "cbd4d58db593fefa808a1977c52883d150af4dd9196600dcd2c2fa1f50871c65",
+    "widthReportedByApp":  3024,
+    "heightReportedByApp":  4032,
+    "benchmarkRelativePath":  "benchmarks/redmi8_mobilenetv3small_fp32_camera_saved_run01.json",
+    "benchmarkSha256":  "27ad7f0782356c6395ebf44c96ca9b7aa7f401a25f16b2c666776e7ad078c18b",
+    "benchmarkTimestampUtc":  "2026-10-27T17:38:12.962Z",
+    "associationBasis":  "User copied the saved camera photo used for this benchmark; file size matches app metadata.",
+    "limitation":  "Photo hash recorded on PC after benchmark; input bytes were not hashed on phone during measurement."
+}

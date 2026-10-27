@@ -1,0 +1,3909 @@
+{
+  "stage": "external_similarity_candidates_pending_review",
+  "plantdoc_commit": "5467f6012d78d1c446145d5f582da6096f852ae8",
+  "source_color_audit_sha256": "dd95b8c28f76eef779d00ceda87e4b9b5115e839644ee6c267b46b73752882f0",
+  "source_pv_similarity_sha256": "2d9773c3f9be72097d1c99eaac2c95b337d22dbb97b36c03d473e22822e6ea16",
+  "plantvillage_split_sha256": "94475b1fdf7459cc99e2fb2dd8f22c6d264684e4723c2c3630eb158f23a297e5",
+  "method": {
+    "name": "custom_dct_hash_v1",
+    "exif_transpose": true,
+    "grayscale_size": [
+      32,
+      32
+    ],
+    "resize": "Pillow LANCZOS",
+    "dct": "type=2, norm=ortho",
+    "low_frequency_block": [
+      8,
+      8
+    ],
+    "threshold": "median excluding DC",
+    "dc_bit": false,
+    "bitorder": "big",
+    "max_hamming_distance": 4
+  },
+  "versions": {
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "scipy": "1.16.3"
+  },
+  "plantdoc_color_policy": {
+    "version": "srgb_white_v1",
+    "exif_transpose": true,
+    "target_color_space": "sRGB",
+    "untagged_images": "assume sRGB",
+    "rendering_intent": "relative_colorimetric",
+    "alpha_background": [
+      255,
+      255,
+      255
+    ],
+    "resize_applied": false
+  },
+  "plantdoc_images": 925,
+  "plantvillage_images": 11738,
+  "internal_candidate_pairs": 21,
+  "internal_cross_label_pairs": 6,
+  "cross_dataset_candidate_pairs": 1,
+  "internal_pairs": [
+    {
+      "distance": 0,
+      "path_a": "test/Tomato leaf bacterial spot/07.17.18-Common_Tomato_Diseases_Canker-258x300.jpg",
+      "path_b": "train/Tomato leaf bacterial spot/bacterial-canker3x2400-2ia1kgd.jpg",
+      "original_class_a": "Tomato leaf bacterial spot",
+      "original_class_b": "Tomato leaf bacterial spot"
+    },
+    {
+      "distance": 0,
+      "path_a": "test/Tomato leaf late blight/18c.jpg",
+      "path_b": "train/Tomato leaf late blight/late_blight1.jpg",
+      "original_class_a": "Tomato leaf late blight",
+      "original_class_b": "Tomato leaf late blight"
+    },
+    {
+      "distance": 0,
+      "path_a": "train/Apple Scab Leaf/Apple-Scab1.jpg",
+      "path_b": "train/Apple Scab Leaf/applescab.jpg",
+      "original_class_a": "Apple Scab Leaf",
+      "original_class_b": "Apple Scab Leaf"
+    },
+    {
+      "distance": 0,
+      "path_a": "train/Bell_pepper leaf spot/green-pepper-plant-diseases-bacterial-spot-on-pepper-plant-green-pepper-plant-diseases-photos.jpg",
+      "path_b": "train/Bell_pepper leaf spot/peppers_bacterial_spot_zoom.jpg",
+      "original_class_a": "Bell_pepper leaf spot",
+      "original_class_b": "Bell_pepper leaf spot"
+    },
+    {
+      "distance": 0,
+      "path_a": "train/Bell_pepper leaf spot/image_1500x1500%253E.jpeg?1467983528.jpg",
+      "path_b": "train/Bell_pepper leaf spot/image_original.jpeg?1472603886.jpg",
+      "original_class_a": "Bell_pepper leaf spot",
+      "original_class_b": "Bell_pepper leaf spot"
+    },
+    {
+      "distance": 0,
+      "path_a": "train/Bell_pepper leaf spot/image_1500x1500%253E.jpeg?1472603885.jpg",
+      "path_b": "train/Bell_pepper leaf spot/image_original.jpeg?1472603885.jpg",
+      "original_class_a": "Bell_pepper leaf spot",
+      "original_class_b": "Bell_pepper leaf spot"
+    },
+    {
+      "distance": 0,
+      "path_a": "train/Tomato Early blight leaf/EBTomato.jpg",
+      "path_b": "train/Tomato Early blight leaf/tomatoblight.jpg",
+      "original_class_a": "Tomato Early blight leaf",
+      "original_class_b": "Tomato Early blight leaf"
+    },
+    {
+      "distance": 0,
+      "path_a": "train/Tomato Early blight leaf/Early-bligh_t.jpg",
+      "path_b": "train/Tomato Early blight leaf/Early-blight.jpg",
+      "original_class_a": "Tomato Early blight leaf",
+      "original_class_b": "Tomato Early blight leaf"
+    },
+    {
+      "distance": 0,
+      "path_a": "train/Tomato Early blight leaf/MPC105550.jpg.rendition.largest.ss.jpg",
+      "path_b": "train/Tomato Septoria leaf spot/MPC105550.jpg.rendition.largest.550.jpg",
+      "original_class_a": "Tomato Early blight leaf",
+      "original_class_b": "Tomato Septoria leaf spot"
+    },
+    {
+      "distance": 0,
+      "path_a": "train/Tomato Early blight leaf/b54d0e40027ff5e90e8ba7e1e9abf9bd--garden-guide-garden-ideas.jpg",
+      "path_b": "train/Tomato Septoria leaf spot/b54d0e40027ff5e90e8ba7e1e9abf9bd.jpg",
+      "original_class_a": "Tomato Early blight leaf",
+      "original_class_b": "Tomato Septoria leaf spot"
+    },
+    {
+      "distance": 0,
+      "path_a": "train/Tomato Early blight leaf/p1020084s.jpg",
+      "path_b": "train/Tomato leaf late blight/tomato_late-blight_04_zoom.jpg",
+      "original_class_a": "Tomato Early blight leaf",
+      "original_class_b": "Tomato leaf late blight"
+    },
+    {
+      "distance": 0,
+      "path_a": "train/Tomato Septoria leaf spot/5c77186a4ea326e5495c9d03cd89ce16.jpg",
+      "path_b": "train/Tomato Septoria leaf spot/eb56b488e349c2de423ab6afbcc4bd5b.jpg",
+      "original_class_a": "Tomato Septoria leaf spot",
+      "original_class_b": "Tomato Septoria leaf spot"
+    },
+    {
+      "distance": 0,
+      "path_a": "train/Tomato Septoria leaf spot/Sept9-300x225.jpg",
+      "path_b": "train/Tomato leaf bacterial spot/FS547-4-big.jpg",
+      "original_class_a": "Tomato Septoria leaf spot",
+      "original_class_b": "Tomato leaf bacterial spot"
+    },
+    {
+      "distance": 0,
+      "path_a": "train/Tomato Septoria leaf spot/Tomato%20bacterial%20spot%20closeup-050S.JPG.jpg",
+      "path_b": "train/Tomato leaf bacterial spot/RyBx7MH.jpg",
+      "original_class_a": "Tomato Septoria leaf spot",
+      "original_class_b": "Tomato leaf bacterial spot"
+    },
+    {
+      "distance": 0,
+      "path_a": "train/Tomato leaf bacterial spot/BCH%20medium%20thumbnail%20for%20upload%20%2814%29.jpg",
+      "path_b": "train/Tomato leaf bacterial spot/BCH%20small%20thumbnail%20for%20upload%20%2814%29.jpg",
+      "original_class_a": "Tomato leaf bacterial spot",
+      "original_class_b": "Tomato leaf bacterial spot"
+    },
+    {
+      "distance": 0,
+      "path_a": "train/Tomato leaf late blight/924977LateBlightLeaf.jpg",
+      "path_b": "train/Tomato leaf late blight/LateBlightLeaf.jpg",
+      "original_class_a": "Tomato leaf late blight",
+      "original_class_b": "Tomato leaf late blight"
+    },
+    {
+      "distance": 0,
+      "path_a": "train/Tomato leaf late blight/TomatoLateBlight-3-Underside-2ebj05b-300x225.jpg",
+      "path_b": "train/Tomato leaf late blight/symptoms_of_late_blight.jpg2__0.jpg",
+      "original_class_a": "Tomato leaf late blight",
+      "original_class_b": "Tomato leaf late blight"
+    },
+    {
+      "distance": 2,
+      "path_a": "train/Bell_pepper leaf spot/Septoria-leaf-spot.jpg",
+      "path_b": "train/Tomato Septoria leaf spot/tomato-blight-treatment-blight.jpg",
+      "original_class_a": "Bell_pepper leaf spot",
+      "original_class_b": "Tomato Septoria leaf spot"
+    },
+    {
+      "distance": 2,
+      "path_a": "train/Tomato Septoria leaf spot/Septoria-Tomato.jpg",
+      "path_b": "train/Tomato Septoria leaf spot/tomatofactsheet.png.png",
+      "original_class_a": "Tomato Septoria leaf spot",
+      "original_class_b": "Tomato Septoria leaf spot"
+    },
+    {
+      "distance": 4,
+      "path_a": "train/Tomato Early blight leaf/3606630.jpg",
+      "path_b": "train/Tomato Early blight leaf/early-blight-pp-labeled_orig.jpg",
+      "original_class_a": "Tomato Early blight leaf",
+      "original_class_b": "Tomato Early blight leaf"
+    },
+    {
+      "distance": 4,
+      "path_a": "train/Tomato Early blight leaf/confused-bacterial-canker-early-blight-zoom.JPG.jpg",
+      "path_b": "train/Tomato Early blight leaf/tomato_D2b-Early-blight---RPitblado_zoom.jpg",
+      "original_class_a": "Tomato Early blight leaf",
+      "original_class_b": "Tomato Early blight leaf"
+    }
+  ],
+  "cross_dataset_pairs": [
+    {
+      "distance": 4,
+      "plantdoc_path": "train/Tomato leaf late blight/TomatoLateBlightTop.jpg",
+      "plantdoc_original_class": "Tomato leaf late blight",
+      "plantvillage_path": "raw/color/Apple___healthy/f09b090f-bff1-4fc9-87ad-1b9e05373698___RS_HL 6035.JPG",
+      "plantvillage_class_id": 0,
+      "plantvillage_split": "test"
+    }
+  ],
+  "plantdoc_hashes": [
+    {
+      "path": "test/Apple Scab Leaf/052609%20Hartman%20Crabapple%20scab%20single%20leaf.JPG.jpg",
+      "hash_hex": "7d4aa14d352dd226"
+    },
+    {
+      "path": "test/Apple Scab Leaf/1b321015-6e33-4f18-aade-888f4383fe92.jpeg.jpg",
+      "hash_hex": "21cc9e306d636ccd"
+    },
+    {
+      "path": "test/Apple Scab Leaf/28-500x375.jpg",
+      "hash_hex": "6d74961ad8c939b0"
+    },
+    {
+      "path": "test/Apple Scab Leaf/816.jpg",
+      "hash_hex": "3c3892c26687c76d"
+    },
+    {
+      "path": "test/Apple Scab Leaf/apple%20scab%20leaf.jpg",
+      "hash_hex": "04c27b1f3a786569"
+    },
+    {
+      "path": "test/Apple Scab Leaf/apple%20scabnew.jpg",
+      "hash_hex": "0b49a4be83d19c97"
+    },
+    {
+      "path": "test/Apple Scab Leaf/apple-scab-5366820.jpg",
+      "hash_hex": "7c73ccf1c4e100ec"
+    },
+    {
+      "path": "test/Apple Scab Leaf/apples_apple-scab_01_zoom.jpg",
+      "hash_hex": "633ef382081f20fb"
+    },
+    {
+      "path": "test/Apple Scab Leaf/apples_apple-scab_02_thm.jpg",
+      "hash_hex": "173c4ab6ea94ec82"
+    },
+    {
+      "path": "test/Apple Scab Leaf/apples_apple-scab_10_zoom.jpg",
+      "hash_hex": "7878e0030f3e0f37"
+    },
+    {
+      "path": "test/Apple leaf/20180511_090912-14gtw8a-e1526047952754.jpg",
+      "hash_hex": "5aa21fe9c808cceb"
+    },
+    {
+      "path": "test/Apple leaf/20180511_091133-24l1vhg-e1526047988236.jpg",
+      "hash_hex": "6798d30825377aaa"
+    },
+    {
+      "path": "test/Apple leaf/20180511_091252-1gy5xf5-e1526048000596.jpg",
+      "hash_hex": "710ef9050dfd16e0"
+    },
+    {
+      "path": "test/Apple leaf/4120978-single-green-leaf-of-apple-tree.jpg",
+      "hash_hex": "3fe09097cb1a4c39"
+    },
+    {
+      "path": "test/Apple leaf/Apple-Leaf-Wallpaper-17.jpg",
+      "hash_hex": "34c19a9c68cf65cc"
+    },
+    {
+      "path": "test/Apple leaf/apple-leaf-14319997.jpg",
+      "hash_hex": "3d3dc2f08b830ccd"
+    },
+    {
+      "path": "test/Apple leaf/apple-leaf-9834637.jpg",
+      "hash_hex": "3e36c0d00fcf3436"
+    },
+    {
+      "path": "test/Apple leaf/apple-leaf-closeup-37636177.jpg",
+      "hash_hex": "3d61c296cf9a0c99"
+    },
+    {
+      "path": "test/Apple leaf/apple-leaf-isolated-white-background-56631026.jpg",
+      "hash_hex": "3cc1d236cb3acc38"
+    },
+    {
+      "path": "test/Bell_pepper leaf spot/00.jpg",
+      "hash_hex": "1bc72168d62b3f06"
+    },
+    {
+      "path": "test/Bell_pepper leaf spot/000.jpg",
+      "hash_hex": "5bdfe2f0c08378c0"
+    },
+    {
+      "path": "test/Bell_pepper leaf spot/01.jpg",
+      "hash_hex": "6eb1b164b16e85a4"
+    },
+    {
+      "path": "test/Bell_pepper leaf spot/Bacterial-spot-pepper2.jpg",
+      "hash_hex": "645de21dc60a5e0f"
+    },
+    {
+      "path": "test/Bell_pepper leaf spot/CMVpepperLeafShock-copy-50QUALITY-1ge8umw.jpg",
+      "hash_hex": "0eb377c7a2e40b42"
+    },
+    {
+      "path": "test/Bell_pepper leaf spot/H5w92.jpg",
+      "hash_hex": "6c91c7bdb2c430e2"
+    },
+    {
+      "path": "test/Bell_pepper leaf spot/bacterial_leaf_spot_pepper_l.jpg",
+      "hash_hex": "37d37a6c24ca5226"
+    },
+    {
+      "path": "test/Bell_pepper leaf spot/pepper-spot.jpg",
+      "hash_hex": "05a17c1673d570da"
+    },
+    {
+      "path": "test/Bell_pepper leaf spot/pepper_bacterial-spot_03_zoom.jpg",
+      "hash_hex": "7713ec1f60d660d0"
+    },
+    {
+      "path": "test/Bell_pepper leaf/10148582-green-leaf-of-pepper.jpg",
+      "hash_hex": "3acad0b58fb48c31"
+    },
+    {
+      "path": "test/Bell_pepper leaf/4825902504_5fa80b65b8_z.jpg",
+      "hash_hex": "43633d9670d9a1c9"
+    },
+    {
+      "path": "test/Bell_pepper leaf/GREEN%20BELL%20PLANT%20YELLOW%20LEAF.JPG.jpg",
+      "hash_hex": "581b69393216b6ae"
+    },
+    {
+      "path": "test/Bell_pepper leaf/IMG_1629.JPG?1507122477.jpg",
+      "hash_hex": "7e58f45c86180f33"
+    },
+    {
+      "path": "test/Bell_pepper leaf/RnGnC.jpg",
+      "hash_hex": "64b536ba2b969485"
+    },
+    {
+      "path": "test/Bell_pepper leaf/e33155.jpg",
+      "hash_hex": "1e3c9803d6f64f12"
+    },
+    {
+      "path": "test/Bell_pepper leaf/pepper_leaf.jpg",
+      "hash_hex": "189c297067e7e607"
+    },
+    {
+      "path": "test/Bell_pepper leaf/why-are-my-pepper-plants-yellow-yellow-pepper-plants-yellow-leaves-green-veins-pepper-plants-yellow-veins.jpg",
+      "hash_hex": "41e9393599daa94c"
+    },
+    {
+      "path": "test/Tomato Early blight leaf/039b47d574bc4bb8a14259a1cd96a741.jpg",
+      "hash_hex": "7af1843e1b66e881"
+    },
+    {
+      "path": "test/Tomato Early blight leaf/100983448.jpg",
+      "hash_hex": "18c73f06629967b1"
+    },
+    {
+      "path": "test/Tomato Early blight leaf/1234080-Early-Blight.jpg",
+      "hash_hex": "1f9f3c480e9ca4cc"
+    },
+    {
+      "path": "test/Tomato Early blight leaf/Shoemaker_7068.JPG.jpg",
+      "hash_hex": "3712b18d52fc74e0"
+    },
+    {
+      "path": "test/Tomato Early blight leaf/bugs-and-blight-061.jpg",
+      "hash_hex": "5c83372e935c0eb2"
+    },
+    {
+      "path": "test/Tomato Early blight leaf/dscn3175.jpg",
+      "hash_hex": "41e36438b57e154e"
+    },
+    {
+      "path": "test/Tomato Early blight leaf/early_blight1-150x150.jpg",
+      "hash_hex": "3b1100535dfa6dc9"
+    },
+    {
+      "path": "test/Tomato Early blight leaf/earlyblight21_.jpg",
+      "hash_hex": "5ba23673c1cd60e2"
+    },
+    {
+      "path": "test/Tomato Early blight leaf/tomato_early-blight_01_zoom.jpg",
+      "hash_hex": "45d47527c467d22a"
+    },
+    {
+      "path": "test/Tomato Septoria leaf spot/0.jpg",
+      "hash_hex": "7be5841223ad5cc6"
+    },
+    {
+      "path": "test/Tomato Septoria leaf spot/2STEM.jpg",
+      "hash_hex": "681c97e192e5cb62"
+    },
+    {
+      "path": "test/Tomato Septoria leaf spot/2septoria-tomato.jpg",
+      "hash_hex": "500e3bb324e12fcb"
+    },
+    {
+      "path": "test/Tomato Septoria leaf spot/55830b60a7cf2.image.jpg",
+      "hash_hex": "4c9454a3cee94597"
+    },
+    {
+      "path": "test/Tomato Septoria leaf spot/6134794031202304.jpeg.jpg",
+      "hash_hex": "06ba35f94f72c4a0"
+    },
+    {
+      "path": "test/Tomato Septoria leaf spot/636227737977191231-septoria-leaf-spot-VT.jpg",
+      "hash_hex": "24e04af1f5de0c0f"
+    },
+    {
+      "path": "test/Tomato Septoria leaf spot/6447731_orig.jpg",
+      "hash_hex": "78ebf0c53c80469e"
+    },
+    {
+      "path": "test/Tomato Septoria leaf spot/7-17-Photo3_Septoria-MARY.jpg",
+      "hash_hex": "16f46893652a536d"
+    },
+    {
+      "path": "test/Tomato Septoria leaf spot/RARZ4.jpg",
+      "hash_hex": "70ea3a50f3e52435"
+    },
+    {
+      "path": "test/Tomato Septoria leaf spot/early-blight-septoria-ls-fig-3.jpg",
+      "hash_hex": "488b5ce37fa88057"
+    },
+    {
+      "path": "test/Tomato Septoria leaf spot/sept4disease-019.jpg",
+      "hash_hex": "7e9d9142c3685d34"
+    },
+    {
+      "path": "test/Tomato leaf bacterial spot/%2320+Bacterial+Spot+and+Speck.jpg",
+      "hash_hex": "3fe0c3e07a0f6039"
+    },
+    {
+      "path": "test/Tomato leaf bacterial spot/07.17.18-Common_Tomato_Diseases_Canker-258x300.jpg",
+      "hash_hex": "145158da4c76e2f6"
+    },
+    {
+      "path": "test/Tomato leaf bacterial spot/Bacterial_spots563.jpg",
+      "hash_hex": "4cd986b15a35d91c"
+    },
+    {
+      "path": "test/Tomato leaf bacterial spot/Tom_Bact3.jpg",
+      "hash_hex": "13976c6a8d4d9e41"
+    },
+    {
+      "path": "test/Tomato leaf bacterial spot/Tom_Bact7.jpg",
+      "hash_hex": "7718934bceb22c46"
+    },
+    {
+      "path": "test/Tomato leaf bacterial spot/Tomato%2BBacterial%2BSpot%2Bon%2BLeaves.jpg",
+      "hash_hex": "4fb43e00679e601f"
+    },
+    {
+      "path": "test/Tomato leaf bacterial spot/bact-spot-fig-1.jpg",
+      "hash_hex": "2df315a6da2c3984"
+    },
+    {
+      "path": "test/Tomato leaf bacterial spot/tomato_bacterial-speck_01_zoom.jpg",
+      "hash_hex": "02150fd645fb96e8"
+    },
+    {
+      "path": "test/Tomato leaf late blight/110822-206-Tomato-blight.jpg",
+      "hash_hex": "5e1506c28f46c56f"
+    },
+    {
+      "path": "test/Tomato leaf late blight/18c.jpg",
+      "hash_hex": "541778c2675867cc"
+    },
+    {
+      "path": "test/Tomato leaf late blight/636368370164094909-late-blight-15-.jpg",
+      "hash_hex": "26fc39081087bfce"
+    },
+    {
+      "path": "test/Tomato leaf late blight/70.jpg",
+      "hash_hex": "1fc7612e56e04af0"
+    },
+    {
+      "path": "test/Tomato leaf late blight/E%29Tomato-late-blight-foliar.jpg",
+      "hash_hex": "04d923ee4e1c9cb9"
+    },
+    {
+      "path": "test/Tomato leaf late blight/IMG_5808.jpg",
+      "hash_hex": "6361b45d36563931"
+    },
+    {
+      "path": "test/Tomato leaf late blight/LateBlt09_06.jpg",
+      "hash_hex": "09a662787ddcc60e"
+    },
+    {
+      "path": "test/Tomato leaf late blight/dsc_8148cs.jpg",
+      "hash_hex": "0a4ba5f09ae90dea"
+    },
+    {
+      "path": "test/Tomato leaf late blight/image.jpg",
+      "hash_hex": "11e34303e0fc3e1f"
+    },
+    {
+      "path": "test/Tomato leaf late blight/late_blight_tomato_leaf_spore1x1200.jpg",
+      "hash_hex": "55873fb1836cc14c"
+    },
+    {
+      "path": "test/Tomato leaf/1684.jpg",
+      "hash_hex": "7bb29185295ec278"
+    },
+    {
+      "path": "test/Tomato leaf/2013-08-20-06.jpg",
+      "hash_hex": "681987c79a745678"
+    },
+    {
+      "path": "test/Tomato leaf/90e2c0.jpg",
+      "hash_hex": "465e2d0f78f1b013"
+    },
+    {
+      "path": "test/Tomato leaf/DSCN1015.JPG.jpg",
+      "hash_hex": "14f1634c4d4e7ca9"
+    },
+    {
+      "path": "test/Tomato leaf/IMG_1246.jpg",
+      "hash_hex": "22402abc3fc5bf0d"
+    },
+    {
+      "path": "test/Tomato leaf/Tomato59.JPG.jpg",
+      "hash_hex": "0ec207a7da55ac27"
+    },
+    {
+      "path": "test/Tomato leaf/Tomato_leaf.jpg",
+      "hash_hex": "07e82d5e3a91323e"
+    },
+    {
+      "path": "test/Tomato leaf/main-qimg-d9c2a93f60568485c989670d9bbf703b.jpg",
+      "hash_hex": "6be4c53ab09b92c8"
+    },
+    {
+      "path": "test/Tomato mold leaf/49%20Leafmold%20Bottom.jpg",
+      "hash_hex": "6fd4d07a0b0b0cf1"
+    },
+    {
+      "path": "test/Tomato mold leaf/50%20Leafmold%20Top.jpg",
+      "hash_hex": "7c41c18fca1e1f68"
+    },
+    {
+      "path": "test/Tomato mold leaf/BIGSD.jpg",
+      "hash_hex": "6b27a4c8a1b5d98c"
+    },
+    {
+      "path": "test/Tomato mold leaf/black_leaf_mold_in_zina_tina.jpg",
+      "hash_hex": "6dcd9d10121636f5"
+    },
+    {
+      "path": "test/Tomato mold leaf/dscn6689.jpg",
+      "hash_hex": "46cb27323f65f009"
+    },
+    {
+      "path": "test/Tomato mold leaf/fungus-univ-of-minnesoeta.jpg",
+      "hash_hex": "06e77ba689d29056"
+    },
+    {
+      "path": "train/Apple Scab Leaf/01Apple-scab-2-Venturia-inaequalis.ashx?w=600&h=408&bc=ffffff.jpg",
+      "hash_hex": "6e425806da9787a7"
+    },
+    {
+      "path": "train/Apple Scab Leaf/11NovMW_W4-A_4b.jpg",
+      "hash_hex": "0ebc30f75133295a"
+    },
+    {
+      "path": "train/Apple Scab Leaf/12-20_apple_scab1.jpg",
+      "hash_hex": "2c09bdfdd3068463"
+    },
+    {
+      "path": "train/Apple Scab Leaf/500_F_125294801_k0A2teQwKxZfTV1pcaerZFf9Th04F04q.jpg",
+      "hash_hex": "14639a62fd8ec686"
+    },
+    {
+      "path": "train/Apple Scab Leaf/6A642AA3-1DB1-4413-B0B6-7FBB68A5904A_original.jpeg?1528657579.jpg",
+      "hash_hex": "1f0a9cefe703032c"
+    },
+    {
+      "path": "train/Apple Scab Leaf/Apple%20scab%20-%20early%20infection%20on%20leaves.JPG.jpg",
+      "hash_hex": "13c4b4d94d9d1c69"
+    },
+    {
+      "path": "train/Apple Scab Leaf/Apple%20scab%20-%20late%20season%20infection%20on%20petiole%20and%20leaf%20underside.JPG.jpg",
+      "hash_hex": "1b8cb63155555556"
+    },
+    {
+      "path": "train/Apple Scab Leaf/Apple-Scab-Mulrooney.jpg",
+      "hash_hex": "1e3439f0a719d469"
+    },
+    {
+      "path": "train/Apple Scab Leaf/Apple-Scab-image-01.jpg",
+      "hash_hex": "0c6736b69b9d6023"
+    },
+    {
+      "path": "train/Apple Scab Leaf/Apple-Scab-image-02.jpg",
+      "hash_hex": "1db97245254659f4"
+    },
+    {
+      "path": "train/Apple Scab Leaf/Apple-Scab.jpg",
+      "hash_hex": "2c035a2f955ba2ad"
+    },
+    {
+      "path": "train/Apple Scab Leaf/Apple-Scab1.jpg",
+      "hash_hex": "253dc830c678d49f"
+    },
+    {
+      "path": "train/Apple Scab Leaf/Apple-Scab_1_1.jpg",
+      "hash_hex": "3da49f4ccb10c7c4"
+    },
+    {
+      "path": "train/Apple Scab Leaf/Apple-scab-on-crab-apple.jpg",
+      "hash_hex": "0ec8ba73b8ac3623"
+    },
+    {
+      "path": "train/Apple Scab Leaf/AppleScab.JPG.jpg",
+      "hash_hex": "6e11d27a89bd8453"
+    },
+    {
+      "path": "train/Apple Scab Leaf/AppleScab02.jpg",
+      "hash_hex": "03cc153f7f0e7308"
+    },
+    {
+      "path": "train/Apple Scab Leaf/AppleScab03.jpg",
+      "hash_hex": "5af106add64c4ba8"
+    },
+    {
+      "path": "train/Apple Scab Leaf/AppleScab14.jpg",
+      "hash_hex": "7806268d0449fdf7"
+    },
+    {
+      "path": "train/Apple Scab Leaf/Apple_Scab163.jpg",
+      "hash_hex": "20349dcf4b994eb2"
+    },
+    {
+      "path": "train/Apple Scab Leaf/Apple_scab.jpg?t=1473441220256&width=300&height=200&name=Apple_scab.jpg",
+      "hash_hex": "6af0c2aa290f2e2f"
+    },
+    {
+      "path": "train/Apple Scab Leaf/Apple_scab_symptoms_on_leaf.jpg",
+      "hash_hex": "198d04c34d5e4be7"
+    },
+    {
+      "path": "train/Apple Scab Leaf/DSC00005.JPG.jpg",
+      "hash_hex": "7a3316da5d8281b5"
+    },
+    {
+      "path": "train/Apple Scab Leaf/DSCF1248-1gz1wpc.jpg",
+      "hash_hex": "539c2de32cc9d170"
+    },
+    {
+      "path": "train/Apple Scab Leaf/IMG_3166_1500x1500%253E.JPG?1473520197.jpg",
+      "hash_hex": "19e027b2718d9cd3"
+    },
+    {
+      "path": "train/Apple Scab Leaf/IMG_3455-xjgwni-1024x1024.jpg",
+      "hash_hex": "7a95815e4f6834b1"
+    },
+    {
+      "path": "train/Apple Scab Leaf/Malus-Scab-disease-225x300.jpg",
+      "hash_hex": "661942279bca0fec"
+    },
+    {
+      "path": "train/Apple Scab Leaf/Scab+close-up5846.jpg",
+      "hash_hex": "74609f3463c39c5c"
+    },
+    {
+      "path": "train/Apple Scab Leaf/acfsca026527.jpg",
+      "hash_hex": "49a56989ad7c1596"
+    },
+    {
+      "path": "train/Apple Scab Leaf/apple%20scab%20MF821.JPG.jpg",
+      "hash_hex": "008b64c933d7ed71"
+    },
+    {
+      "path": "train/Apple Scab Leaf/apple-scab-disease-tree-fungus-906x391.jpg",
+      "hash_hex": "6070cf0f25a7f1e0"
+    },
+    {
+      "path": "train/Apple Scab Leaf/apple-scab-disease.jpg",
+      "hash_hex": "41f62f955b185855"
+    },
+    {
+      "path": "train/Apple Scab Leaf/apple-scab-leaf-big.jpg",
+      "hash_hex": "3d07cbb4d06b0794"
+    },
+    {
+      "path": "train/Apple Scab Leaf/apple-scab-obst-krankheit-m7akxy.jpg",
+      "hash_hex": "079a3e4ad83e3607"
+    },
+    {
+      "path": "train/Apple Scab Leaf/apple-scab-venturia-inaequalis-early-leaf-infection-and-mycelium-AW0TTX.jpg",
+      "hash_hex": "18a76f9943fc6980"
+    },
+    {
+      "path": "train/Apple Scab Leaf/apple-scab-venturia-inaequalis-early-leaf-infection-and-mycelium-bxbd0k.jpg",
+      "hash_hex": "071ec0699b15f45b"
+    },
+    {
+      "path": "train/Apple Scab Leaf/apple-scab-venturia-inaequalis-early-leaf-infection-and-mycelium-bxbd23.jpg",
+      "hash_hex": "2fe2d0f0811ffe08"
+    },
+    {
+      "path": "train/Apple Scab Leaf/apple-scab-venturia-inaequalis-germinated-from-a-spore-shower-on-an-apple-leaf-X31BGG.jpg",
+      "hash_hex": "50963f6ae025cdc3"
+    },
+    {
+      "path": "train/Apple Scab Leaf/apple-scab-venturia-inaequalis-germinated-from-a-spore-shower-on-an-aw08hw.jpg",
+      "hash_hex": "15436a3fa7789846"
+    },
+    {
+      "path": "train/Apple Scab Leaf/apple-scab-venturia-inaequalis-leaf-symptoms-on-tree-dark-fungal-pustules-aceg6b.jpg",
+      "hash_hex": "1216b9762a7dce09"
+    },
+    {
+      "path": "train/Apple Scab Leaf/apple-scab-venturia-inaequalis-lesions-mycelium-on-leaves-a8h9nb.jpg",
+      "hash_hex": "004daf28e176fa1b"
+    },
+    {
+      "path": "train/Apple Scab Leaf/apple-scab_figure-2.jpg",
+      "hash_hex": "709c81f88fd097c9"
+    },
+    {
+      "path": "train/Apple Scab Leaf/apple_scab.jpg",
+      "hash_hex": "2f92c4e99b2d1ce0"
+    },
+    {
+      "path": "train/Apple Scab Leaf/apple_scab1.jpg",
+      "hash_hex": "057f7ec425de8a80"
+    },
+    {
+      "path": "train/Apple Scab Leaf/apple_scab2.jpg",
+      "hash_hex": "05d36ea4e973c2d0"
+    },
+    {
+      "path": "train/Apple Scab Leaf/apple_scab_1465_180.jpg",
+      "hash_hex": "7af0c5c3aa8294ae"
+    },
+    {
+      "path": "train/Apple Scab Leaf/apple_scab_early_jc_sm.jpg",
+      "hash_hex": "5e6076c22aa26bbc"
+    },
+    {
+      "path": "train/Apple Scab Leaf/apples-severely-affected-by-apple-scab-venturia-inaequalis-dgk11a.jpg",
+      "hash_hex": "5a4e65399169b934"
+    },
+    {
+      "path": "train/Apple Scab Leaf/apples_apple-scab_02_zoom.jpg",
+      "hash_hex": "195a760c97ad7491"
+    },
+    {
+      "path": "train/Apple Scab Leaf/apples_apple-scab_03_zoom.jpg",
+      "hash_hex": "74c8446ea7f69492"
+    },
+    {
+      "path": "train/Apple Scab Leaf/applescab-500x383.jpg",
+      "hash_hex": "35867e759172e828"
+    },
+    {
+      "path": "train/Apple Scab Leaf/applescab.jpg",
+      "hash_hex": "253dc830c678d49f"
+    },
+    {
+      "path": "train/Apple Scab Leaf/applescab004.jpg",
+      "hash_hex": "527b641cd176c525"
+    },
+    {
+      "path": "train/Apple Scab Leaf/applescab2.jpg",
+      "hash_hex": "6094ccf31b6eb530"
+    },
+    {
+      "path": "train/Apple Scab Leaf/applescab_lf.jpg",
+      "hash_hex": "38edc0da8734cba4"
+    },
+    {
+      "path": "train/Apple Scab Leaf/applescableaf-pcd.jpg",
+      "hash_hex": "498959d9a4a587cd"
+    },
+    {
+      "path": "train/Apple Scab Leaf/applescableaf.jpg",
+      "hash_hex": "03f029a37d874cdc"
+    },
+    {
+      "path": "train/Apple Scab Leaf/applescabmalus1.jpg",
+      "hash_hex": "7bca9076b06d8730"
+    },
+    {
+      "path": "train/Apple Scab Leaf/appletree%20leaf.jpg",
+      "hash_hex": "7f211ada0bd8898d"
+    },
+    {
+      "path": "train/Apple Scab Leaf/appscab.jpg",
+      "hash_hex": "420a3975e105dd9f"
+    },
+    {
+      "path": "train/Apple Scab Leaf/branch-with-ill-leaf-of-apple-scab-disease-picture-id928917010?k=6&m=928917010&s=612x612&w=0&h=UY6EBbnGkTzVcp4Tm8myYO7KoIOtrZo3VRDrd91qslo=.jpg",
+      "hash_hex": "646f3b35720fd00c"
+    },
+    {
+      "path": "train/Apple Scab Leaf/crabapple%20scab%20Snowdrift%201%20Crab%206-24-16.JPG.jpg",
+      "hash_hex": "5964b6ba18fdd048"
+    },
+    {
+      "path": "train/Apple Scab Leaf/disease-on-fruit-scab-on-apple-tree-j1r0jp.jpg",
+      "hash_hex": "6f34b0c3b64ba01e"
+    },
+    {
+      "path": "train/Apple Scab Leaf/early-symptoms-of-scab-venturia-inaequalis-on-apple-leaves-AW051N.jpg",
+      "hash_hex": "529439c36b9cbca2"
+    },
+    {
+      "path": "train/Apple Scab Leaf/early_symptoms_of_crabapple_scab_on_prairifire.jpg",
+      "hash_hex": "33730c85e1c27e2e"
+    },
+    {
+      "path": "train/Apple Scab Leaf/image0002.jpg",
+      "hash_hex": "6ee7cec38301e0f0"
+    },
+    {
+      "path": "train/Apple Scab Leaf/image005.jpg",
+      "hash_hex": "130473355e7b38b8"
+    },
+    {
+      "path": "train/Apple Scab Leaf/img_1916.jpg",
+      "hash_hex": "25c1d6ce9a85d9d0"
+    },
+    {
+      "path": "train/Apple Scab Leaf/img_1920.jpg",
+      "hash_hex": "047b9b1bcb82f0d8"
+    },
+    {
+      "path": "train/Apple Scab Leaf/img_6415.jpg",
+      "hash_hex": "3d69700852a5e6bd"
+    },
+    {
+      "path": "train/Apple Scab Leaf/inaequalis1a.jpg",
+      "hash_hex": "133d3365ad888e3a"
+    },
+    {
+      "path": "train/Apple Scab Leaf/inaequalis1b.jpg",
+      "hash_hex": "581978d225ee652d"
+    },
+    {
+      "path": "train/Apple Scab Leaf/s-l300.jpg",
+      "hash_hex": "6cf7d4b1e439c009"
+    },
+    {
+      "path": "train/Apple Scab Leaf/scab-apple-leaf.jpg",
+      "hash_hex": "58ce91399f85298e"
+    },
+    {
+      "path": "train/Apple Scab Leaf/scab-disease-apple-leaf-macro-62212448.jpg",
+      "hash_hex": "389cd56707d86564"
+    },
+    {
+      "path": "train/Apple Scab Leaf/scab-disease-small.jpg",
+      "hash_hex": "41c660fc15331b5f"
+    },
+    {
+      "path": "train/Apple Scab Leaf/scab-on-foliage-300x259.jpg",
+      "hash_hex": "55956f1a647970c4"
+    },
+    {
+      "path": "train/Apple Scab Leaf/scab-on-tall-spindle-apple-tree-d3phw6.jpg",
+      "hash_hex": "335ac90d9a42ef31"
+    },
+    {
+      "path": "train/Apple Scab Leaf/scab-venturia-inaequalis-development-of-disease-on-the-stem-upper-B359MJ.jpg",
+      "hash_hex": "62e6451a2e29bb65"
+    },
+    {
+      "path": "train/Apple Scab Leaf/scab_large.jpg",
+      "hash_hex": "17306cf8704557ce"
+    },
+    {
+      "path": "train/Apple Scab Leaf/scab_on_leaf.jpg",
+      "hash_hex": "4465909215333bff"
+    },
+    {
+      "path": "train/Apple Scab Leaf/schurft.jpg",
+      "hash_hex": "2a349442b4eb4ebe"
+    },
+    {
+      "path": "train/Apple Scab Leaf/seriously-unwell-apple-tree-fruit-brown-and-split-yellow-spots-on-leaves-scab-P67H27.jpg",
+      "hash_hex": "38c3d3b8618e0f9c"
+    },
+    {
+      "path": "train/Apple Scab Leaf/venturia.jpg",
+      "hash_hex": "3cc0c94f0ff815f0"
+    },
+    {
+      "path": "train/Apple leaf/20130519yellowingappleleaves.jpg",
+      "hash_hex": "4c9a2becd156c9c8"
+    },
+    {
+      "path": "train/Apple leaf/2017-09-23-07-48-04.jpg",
+      "hash_hex": "1bb3a76c481ae62c"
+    },
+    {
+      "path": "train/Apple leaf/4633813-sweet-apple-with-leaf.jpg",
+      "hash_hex": "6dcdc024cb9a9e32"
+    },
+    {
+      "path": "train/Apple leaf/Apple-Leaves-Diabetes.jpg",
+      "hash_hex": "60d99733d80b5572"
+    },
+    {
+      "path": "train/Apple leaf/AppleLeavesInRain.jpg",
+      "hash_hex": "29f47937b8c20a69"
+    },
+    {
+      "path": "train/Apple leaf/Apple_tree_leaf_J1.jpg",
+      "hash_hex": "15b26987642dfe60"
+    },
+    {
+      "path": "train/Apple leaf/CRABAPPLE2_leaves.jpg",
+      "hash_hex": "5c7b28049a34adeb"
+    },
+    {
+      "path": "train/Apple leaf/CRABAPPLE3_leaves.jpg",
+      "hash_hex": "0cb34aa23d58fca5"
+    },
+    {
+      "path": "train/Apple leaf/CRABAPPLE_leaves.jpg",
+      "hash_hex": "6df61048417ef8e1"
+    },
+    {
+      "path": "train/Apple leaf/Crab-Apple-%28Malus-Sylvestris%29-Leaf.jpg",
+      "hash_hex": "6afca9e888046e57"
+    },
+    {
+      "path": "train/Apple leaf/Dwarf-Apple-Pink-Lady-2545.jpeg.jpg",
+      "hash_hex": "27279a964a9959ac"
+    },
+    {
+      "path": "train/Apple leaf/June%2B2010%2B022.JPG.jpg",
+      "hash_hex": "62ef36869166496a"
+    },
+    {
+      "path": "train/Apple leaf/Malus+sylvestris+-+Crab+Apple+04.jpg",
+      "hash_hex": "01524ea73e8f6596"
+    },
+    {
+      "path": "train/Apple leaf/apple-tree-branch-blossom-plant-fruit-berry-leaf-flower-food-green-produce-evergreen-flora-sad-shrub-apples-branch-with-apples-flowering-plant-rose-family-acerola-malpighia-woody-plant-land-plant-928225.jpg",
+      "hash_hex": "5113362ee6de2932"
+    },
+    {
+      "path": "train/Apple leaf/apple-tree-branch-green-leaves-fresh-isolated-white-background-33032922.jpg",
+      "hash_hex": "3d98c6368a6df482"
+    },
+    {
+      "path": "train/Apple leaf/apple-tree-branch-green-leaves-fresh-isolated-white-background-33032924.jpg",
+      "hash_hex": "2f0ddde541696191"
+    },
+    {
+      "path": "train/Apple leaf/apple-tree-branch-plant-fruit-leaf-flower-food-green-produce-flora-immature-apple-tree-flowering-plant-wild-apple-tree-apple-gear-land-plant-606389.jpg",
+      "hash_hex": "63e75fa82b4444e4"
+    },
+    {
+      "path": "train/Apple leaf/apple-tree-leaf-curl-apple-tree-leaf-curl-aphids-apple-tree-leaves-curling-too-much-water.jpg",
+      "hash_hex": "405e183719a7d63b"
+    },
+    {
+      "path": "train/Apple leaf/apple-tree-leaves.jpg",
+      "hash_hex": "48e6706d5c374ce4"
+    },
+    {
+      "path": "train/Apple leaf/appleleaf+trial+007.JPG.jpg",
+      "hash_hex": "4c75c2988779b592"
+    },
+    {
+      "path": "train/Apple leaf/apples_silver-leaf_04_zoom.jpg",
+      "hash_hex": "41ed3f8801e73987"
+    },
+    {
+      "path": "train/Apple leaf/autumn-red-apple-leaves.jpg",
+      "hash_hex": "55364ef5321a9562"
+    },
+    {
+      "path": "train/Apple leaf/bright-red-crab-apple-fruit-malus-john-downie-on-the-tree-in-late-KH3WRX.jpg",
+      "hash_hex": "2d8c6535fa83d0cc"
+    },
+    {
+      "path": "train/Apple leaf/closeup-red-apple-fruit-leaf-isolated-white-background-57605895.jpg",
+      "hash_hex": "63ba9c6381cc996c"
+    },
+    {
+      "path": "train/Apple leaf/crab_apple_03_leaves.jpg",
+      "hash_hex": "46584b0d9dfaf091"
+    },
+    {
+      "path": "train/Apple leaf/depositphotos_27383223-stock-photo-apple-leaves.jpg",
+      "hash_hex": "3b1d94339478c8ce"
+    },
+    {
+      "path": "train/Apple leaf/depositphotos_30057617-Green-leaf-of-apple-tree.jpg",
+      "hash_hex": "6e68c4a58f961c9a"
+    },
+    {
+      "path": "train/Apple leaf/depositphotos_4505396-Green-apple-leaf.jpg",
+      "hash_hex": "6a4a87ad9625d833"
+    },
+    {
+      "path": "train/Apple leaf/depositphotos_45748597-stock-photo-ripe-apple-with-leaf.jpg",
+      "hash_hex": "3d9e9668cae0c827"
+    },
+    {
+      "path": "train/Apple leaf/depositphotos_55202179-stock-photo-green-apple-with-leaf-and.jpg",
+      "hash_hex": "6d66c291859c9a73"
+    },
+    {
+      "path": "train/Apple leaf/depositphotos_56066889-stock-photo-apple-with-leaf.jpg",
+      "hash_hex": "69c79638c79cca30"
+    },
+    {
+      "path": "train/Apple leaf/depositphotos_6657863-stock-photo-single-red-apple-with-leaf.jpg",
+      "hash_hex": "3c9f8668dae06923"
+    },
+    {
+      "path": "train/Apple leaf/flat,1000x1000,075,f.u2.jpg",
+      "hash_hex": "6b4a90b587569e32"
+    },
+    {
+      "path": "train/Apple leaf/fresh-wet-green-apple-leaf-water-drops-isolated-white-background-31353097.jpg",
+      "hash_hex": "3d1fd2c0cbe06471"
+    },
+    {
+      "path": "train/Apple leaf/fruit_apple_apple-tree_wallpaper_EA60026.jpg",
+      "hash_hex": "5131696d588476cf"
+    },
+    {
+      "path": "train/Apple leaf/green-apple-fruits-leaf-16266077.jpg",
+      "hash_hex": "351e9c7ccbe0e0c2"
+    },
+    {
+      "path": "train/Apple leaf/green-apple-fruits-leaf-25050127.jpg",
+      "hash_hex": "3c3e81e1c2c3693d"
+    },
+    {
+      "path": "train/Apple leaf/green-apple-leaf-26110796.jpg",
+      "hash_hex": "75c6c42dc838cb9a"
+    },
+    {
+      "path": "train/Apple leaf/green-apple-leaf-cut-white-ripe-background-clipping-path-42422046.jpg",
+      "hash_hex": "3e1f99f0c4e0c8c9"
+    },
+    {
+      "path": "train/Apple leaf/green-apple-leaf-slice-isolated-white-ripe-background-clipping-path-42352971.jpg",
+      "hash_hex": "684a97a59472cd99"
+    },
+    {
+      "path": "train/Apple leaf/green-apple-leaf-slice-isolated-white-ripe-background-clipping-path-44598638.jpg",
+      "hash_hex": "3b3ec0f0c24791cd"
+    },
+    {
+      "path": "train/Apple leaf/green-apple-leaf-slice-isolated-white-ripe-background-clipping-path-45471482.jpg",
+      "hash_hex": "6d64c29195bc985b"
+    },
+    {
+      "path": "train/Apple leaf/green-apple-leaf-white-background-33503979.jpg",
+      "hash_hex": "2d3c9ac361d82c37"
+    },
+    {
+      "path": "train/Apple leaf/green-leaf-apple-tree-14300049.jpg",
+      "hash_hex": "34cbc33c4d3074d3"
+    },
+    {
+      "path": "train/Apple leaf/green-leaf-apple-tree-isolated-white-background-33032695.jpg",
+      "hash_hex": "2d3e96c1d8cc65d0"
+    },
+    {
+      "path": "train/Apple leaf/green-leaf-picture-id177130309?b=1&k=6&m=177130309&s=612x612&w=0&h=VP3U0AM5j0fvQqOwuI5f7cmb2Ji88mVep0eoXQaJRfs=.jpg",
+      "hash_hex": "684a85ad9fb49a92"
+    },
+    {
+      "path": "train/Apple leaf/grow-an-apple-tree-from-seed-in-singapore-img5.jpg",
+      "hash_hex": "40a40768653e7e6f"
+    },
+    {
+      "path": "train/Apple leaf/leaf-apple-tree-one-green-isolated-41556482.jpg",
+      "hash_hex": "31ccc73ccc3330e3"
+    },
+    {
+      "path": "train/Apple leaf/leaves-isolated-on-white-background-picture-id537925565?k=6&m=537925565&s=612x612&w=0&h=Ogzc4YHTI4i4q9aiTIG6Zq2sAMv6xTKiDlCmYANlzK8=.jpg",
+      "hash_hex": "34f8e0169be5c319"
+    },
+    {
+      "path": "train/Apple leaf/malus-floribunda-le-amoro2-a.jpg",
+      "hash_hex": "3fc0c33fe40d30c3"
+    },
+    {
+      "path": "train/Apple leaf/red-apple-green-leaf-isolated-white-background-57496220.jpg",
+      "hash_hex": "3dc9c2349b332c36"
+    },
+    {
+      "path": "train/Apple leaf/red-apple-leaf-slice-white-background-29914331.jpg",
+      "hash_hex": "3e62e039919c36e3"
+    },
+    {
+      "path": "train/Apple leaf/red-apple-leaves-309078.jpg",
+      "hash_hex": "31c1d936cccc2e93"
+    },
+    {
+      "path": "train/Apple leaf/red-apple-one-leaf-13226302.jpg",
+      "hash_hex": "681f97789d61d8c0"
+    },
+    {
+      "path": "train/Apple leaf/ripe-red-apple-with-green-leaf-isolated-on-white-picture-id184640296?s=612x612.jpg",
+      "hash_hex": "3ccdc2348f349ab2"
+    },
+    {
+      "path": "train/Apple leaf/ripe-red-apple-with-leaf-picture-id117485645?b=1&k=6&m=117485645&s=612x612&w=0&h=Ii96HYzF-2E5ky-IcXbVhvEFvU28o0rlkwagb7T6LhY=.jpg",
+      "hash_hex": "6a919562c3cf9169"
+    },
+    {
+      "path": "train/Apple leaf/shiny-red-apple-green-leaf-isolated-white-background-56202743.jpg",
+      "hash_hex": "6587966a9b319934"
+    },
+    {
+      "path": "train/Apple leaf/stock-photo-apple-leaf-isolated-on-white-background-287560226.jpg",
+      "hash_hex": "686a97859ad249da"
+    },
+    {
+      "path": "train/Apple leaf/stock-photo-apple-leaf-set-isolated-on-white-background-300957002.jpg",
+      "hash_hex": "6ce6b02c91998ece"
+    },
+    {
+      "path": "train/Apple leaf/stock-photo-apple-leaves-collection-isolated-on-white-background-373945045.jpg",
+      "hash_hex": "6e4a64e0990db5b5"
+    },
+    {
+      "path": "train/Apple leaf/stock-photo-apple-leaves-isolated-on-a-white-background-leaf-from-an-apple-tree-cut-from-background-520909219.jpg",
+      "hash_hex": "639b94e44e29b8e2"
+    },
+    {
+      "path": "train/Apple leaf/stock-photo-apple-leaves-isolated-on-the-white-background-729570907.jpg",
+      "hash_hex": "3c4fc3b0c2f13cc4"
+    },
+    {
+      "path": "train/Apple leaf/stock-photo-apple-leaves-isolated-on-white-background-232913425.jpg",
+      "hash_hex": "3b2bc44fc4b07992"
+    },
+    {
+      "path": "train/Apple leaf/stock-photo-apple-leaves-isolated-on-white-background-295979933.jpg",
+      "hash_hex": "68c7c63c9890cf93"
+    },
+    {
+      "path": "train/Apple leaf/stock-photo-apple-leaves-isolated-on-white-background-326520134.jpg",
+      "hash_hex": "7831a75ab0cf8592"
+    },
+    {
+      "path": "train/Apple leaf/stock-photo-apple-leaves-isolated-on-white-collection-197880929.jpg",
+      "hash_hex": "7b0e9eb9e454b030"
+    },
+    {
+      "path": "train/Apple leaf/stock-photo-apple-leaves-set-isolated-on-white-271652246.jpg",
+      "hash_hex": "3a728f1de8b470c2"
+    },
+    {
+      "path": "train/Apple leaf/stock-photo-apple-tree-leaf-isolated-on-a-white-622503302.jpg",
+      "hash_hex": "6a3595c2c19acac7"
+    },
+    {
+      "path": "train/Apple leaf/stock-photo-fresh-apple-leaf-isolated-on-white-collection-407823346.jpg",
+      "hash_hex": "7a0fac70a1a2c71e"
+    },
+    {
+      "path": "train/Apple leaf/stock-photo-green-apple-leaf-clipping-path-258728936.jpg",
+      "hash_hex": "38c2c73dd89039cb"
+    },
+    {
+      "path": "train/Apple leaf/stock-photo-green-apple-leaf-isolated-on-white-with-clipping-path-195130079.jpg",
+      "hash_hex": "6a3594c293da4b8d"
+    },
+    {
+      "path": "train/Apple leaf/stock-photo-green-apple-leaves-on-the-white-background-796491496.jpg",
+      "hash_hex": "2e0ec1cff43199c4"
+    },
+    {
+      "path": "train/Apple leaf/stock-photo-isolated-apple-green-granny-smith-apple-with-leaf-isolated-on-white-background-60343762.jpg",
+      "hash_hex": "6d49d0b487c2de1a"
+    },
+    {
+      "path": "train/Apple leaf/stock-photo-one-green-leaf-of-apple-tree-isolated-on-white-background-close-up-studio-photography-102522179.jpg",
+      "hash_hex": "3a1f81c0dac31b8f"
+    },
+    {
+      "path": "train/Apple leaf/stock-photo-red-apple-with-green-leaf-isolated-on-white-background-with-clipping-path-327512429.jpg",
+      "hash_hex": "32cbc936a4b1b193"
+    },
+    {
+      "path": "train/Apple leaf/stock-photo-red-apple-with-leaf-124592107.jpg",
+      "hash_hex": "2ccdc6a44f9b1893"
+    },
+    {
+      "path": "train/Apple leaf/stock-photo-red-apple-with-leaf-138430751.jpg",
+      "hash_hex": "659292718bc7c99c"
+    },
+    {
+      "path": "train/Apple leaf/stock-photo-red-apple-with-leaves-isolated-on-white-99003845.jpg",
+      "hash_hex": "2dcbc2e04da51cb5"
+    },
+    {
+      "path": "train/Apple leaf/stock-photo-sweet-apple-with-leaf-111143150.jpg",
+      "hash_hex": "6d4dc224cb9b9c92"
+    },
+    {
+      "path": "train/Apple leaf/stock-photo-whole-ripe-green-apple-with-apple-leaf-and-green-apple-half-isolated-on-white-background-with-566226067.jpg",
+      "hash_hex": "6aca95a5509363da"
+    },
+    {
+      "path": "train/Apple leaf/yellow-apple-leaves-isolated-10868989.jpg",
+      "hash_hex": "3d69c39e4e613c90"
+    },
+    {
+      "path": "train/Apple leaf/yellow-ripe-apple-leaf-27092797.jpg",
+      "hash_hex": "3d1bc0c00f37fc98"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/0.jpg",
+      "hash_hex": "36a42c5ae82d17b9"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/0000.jpg",
+      "hash_hex": "63f50c0d1fa4099f"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/02.jpg",
+      "hash_hex": "3e84c1618f789e4b"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/03.jpg",
+      "hash_hex": "6e819576c36e8d0a"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/04.jpg",
+      "hash_hex": "00cf90701fddb695"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/05.jpg",
+      "hash_hex": "25dfc0b28b86d235"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/06.jpg",
+      "hash_hex": "0e9671494d1f2acb"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/100_1657.jpg",
+      "hash_hex": "4ac7c7b838aa3f40"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/4-dogwood_pm.jpg",
+      "hash_hex": "4dd07af416a8b60b"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/534a.jpg",
+      "hash_hex": "34cd2b30c5e556c6"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/Bacterial-spot-symptoms-on-pepper-leaves-for-web.jpg",
+      "hash_hex": "5e003d7989094fed"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/BacterialSpot08.jpg",
+      "hash_hex": "26fd3214e38afa22"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/BacterialSpot09.jpg",
+      "hash_hex": "53be6cf0e40249d9"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/BacterialSpot10.jpg",
+      "hash_hex": "3a0c8364d7ea1579"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/BacterialSpot17.jpg",
+      "hash_hex": "6a8dc842a67ca763"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/Bacterial_leaf_spot_symptoms.jpg",
+      "hash_hex": "458503827bfa3597"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/FO3zR.jpg",
+      "hash_hex": "5b88cff98899f088"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/G3O1I.jpg",
+      "hash_hex": "6405df3c9c728d43"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/GX3DYbwOynSj6HftBUajAw_m.jpg",
+      "hash_hex": "06603f7f22e0cea5"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/Habanero1.jpg",
+      "hash_hex": "13d868e34fa54ba4"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/IMG_0945.jpg",
+      "hash_hex": "39a17b8974f0269c"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/IMG_6029-001_1500x1500%253E.JPG?1403119544.jpg",
+      "hash_hex": "7793d2c4e01ad3c2"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/P5270397.JPG.jpg",
+      "hash_hex": "06f0e6d2b0be694a"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/Pepper-BLS-Leaf_93303-e1370119902259.jpg",
+      "hash_hex": "6de84c8af81623d5"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/Pepper-problem.jpg",
+      "hash_hex": "55c308527b57691b"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/PepperPhytophLeaf3-2f94629.jpg",
+      "hash_hex": "67794e50e0eba603"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/Septoria-leaf-spot.jpg",
+      "hash_hex": "2a88551eafeee828"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/TCSV_Pepper%20%284%29.jpg",
+      "hash_hex": "6295fd62073d48c3"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/TCSV_Pepper%20%285%29.jpg",
+      "hash_hex": "78ed9c0363b0c33a"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/TCSV_Pepper%20%286%29.jpg",
+      "hash_hex": "2a4bf50eb009f23e"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/bJrFf.jpg",
+      "hash_hex": "630fe796e9a29320"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/bacspot_confused_w_pseudomonas.jpg",
+      "hash_hex": "1361ec0cf827d91e"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/bacterial-leaf-spot-on-peppers.jpg",
+      "hash_hex": "5de6213c1638f0ad"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/bacterialCanker08-129kre6-on-pepper-50-QUALITY-1tzxf2r.jpg",
+      "hash_hex": "4b18677f203f7411"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/bacterial_leaf_spot_pepper_plant_l.jpg",
+      "hash_hex": "4387a664cf54e84b"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/bacterialspot3_600px.jpg",
+      "hash_hex": "50de4b65e0493e72"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/e2Vlc.jpg",
+      "hash_hex": "7498574906ed62f4"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/e4d0e5.jpg",
+      "hash_hex": "4fe5403ab792186d"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/ed8e20.jpg",
+      "hash_hex": "4623d8017f33cbcc"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/figure1.jpg",
+      "hash_hex": "3906dece86a6a683"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/file.php?id=5336&t=1.jpg",
+      "hash_hex": "711bc76c1c3258e3"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/gray-leaf-spot-disease-on-260nw-559799659.jpg",
+      "hash_hex": "35e4a816a149ec7e"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/green-pepper-plant-diseases-bacterial-spot-on-pepper-plant-green-pepper-plant-diseases-photos.jpg",
+      "hash_hex": "11c59c274513ad3f"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/image_1500x1500%253E.jpeg?1467983528.jpg",
+      "hash_hex": "1af2ea5af1731218"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/image_1500x1500%253E.jpeg?1472603885.jpg",
+      "hash_hex": "3f26c0018fd73e8c"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/image_300x300%2523.jpeg?1472603885.jpg",
+      "hash_hex": "3126d2d9cfd1060f"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/image_300x300%2523.jpeg?1472603886.jpg",
+      "hash_hex": "18b553d4b873119d"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/image_original.jpeg?1472603885.jpg",
+      "hash_hex": "3f26c0018fd73e8c"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/image_original.jpeg?1472603886.jpg",
+      "hash_hex": "1af2ea5af1731218"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/may27pepleaes001.jpg",
+      "hash_hex": "67124d6cd829599e"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/may27pepleaes002.jpg",
+      "hash_hex": "68c29fb44b78432d"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/pepper-plant-leaves-holes-in-pepper-plant-leaves-holes-in-pepper-plant-leaves-small-holes-in-pepper-plant-leaves-pepper-plant-leaves-eaten.jpg",
+      "hash_hex": "24c9d0b2ece86eaa"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/pepper-plant-leaves-turning-yellow-plants-turning-yellow-pepper-plant-leaves-turning-yellow-with-brown-spots.jpg",
+      "hash_hex": "2efbf06ab50d1038"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/pepper_V5a.jpg",
+      "hash_hex": "6362999487819bde"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/pepper_bacterial-spot_02_zoom.jpg",
+      "hash_hex": "53103e5e682dac67"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/pepper_bacterial-spot_04_zoom.jpg",
+      "hash_hex": "2fa954b524f524d2"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/pepper_phytophtera10x1200.jpg",
+      "hash_hex": "05876dcaa84b95c7"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/pepper_phytophtera12x500.jpg",
+      "hash_hex": "6839a5d69e8a8565"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/pepperplantwithbacterialspotimg3206.jpg",
+      "hash_hex": "184cb6d2ba259fa2"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/peppers_bacterial_spot_onpeppertransplant_zoom.jpg",
+      "hash_hex": "0467a95b9a3195ad"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/peppers_bacterial_spot_zoom.jpg",
+      "hash_hex": "11c59c274513ad3f"
+    },
+    {
+      "path": "train/Bell_pepper leaf spot/thrips001.jpg",
+      "hash_hex": "7985f1b7e19d8084"
+    },
+    {
+      "path": "train/Bell_pepper leaf/004-10.jpg",
+      "hash_hex": "45d128d19794cbc7"
+    },
+    {
+      "path": "train/Bell_pepper leaf/007.JPG.jpg",
+      "hash_hex": "13804db2f2c927b7"
+    },
+    {
+      "path": "train/Bell_pepper leaf/0f3sA.jpg",
+      "hash_hex": "5f9830256bcef00e"
+    },
+    {
+      "path": "train/Bell_pepper leaf/14ec45.jpg",
+      "hash_hex": "3fe1820effd84141"
+    },
+    {
+      "path": "train/Bell_pepper leaf/2477703364_0c94646b48.jpg",
+      "hash_hex": "7abcd82ee8024676"
+    },
+    {
+      "path": "train/Bell_pepper leaf/28a593.jpg",
+      "hash_hex": "20c1bef8f1afb009"
+    },
+    {
+      "path": "train/Bell_pepper leaf/387502.jpg",
+      "hash_hex": "274af8239256a756"
+    },
+    {
+      "path": "train/Bell_pepper leaf/5493139683d035a18fd0dfa12893f38b--outdoor-decor-worms.jpg",
+      "hash_hex": "7edf1955528208ec"
+    },
+    {
+      "path": "train/Bell_pepper leaf/951d30.jpg",
+      "hash_hex": "5ff0e1c7382498c3"
+    },
+    {
+      "path": "train/Bell_pepper leaf/Bell-pepper-leaves.jpg",
+      "hash_hex": "41b543426c7d1e5e"
+    },
+    {
+      "path": "train/Bell_pepper leaf/Bell-pepper-plant.JPG.jpg",
+      "hash_hex": "77e7979aec110424"
+    },
+    {
+      "path": "train/Bell_pepper leaf/CMZEb.jpg",
+      "hash_hex": "279828e421ed5c9f"
+    },
+    {
+      "path": "train/Bell_pepper leaf/DSC04477.JPG.jpg",
+      "hash_hex": "530f79e1b03660c7"
+    },
+    {
+      "path": "train/Bell_pepper leaf/DSCN0652.jpg",
+      "hash_hex": "18fa02039f3cb39b"
+    },
+    {
+      "path": "train/Bell_pepper leaf/DSCN3768.JPG.jpg",
+      "hash_hex": "0ee16047fad9c469"
+    },
+    {
+      "path": "train/Bell_pepper leaf/DSCN5835_original.JPG?1472909566.jpg",
+      "hash_hex": "088645cd1b78eadd"
+    },
+    {
+      "path": "train/Bell_pepper leaf/IMG_1495.JPG.jpg",
+      "hash_hex": "519278295f8b1ee1"
+    },
+    {
+      "path": "train/Bell_pepper leaf/IMG_2855-1.jpg",
+      "hash_hex": "09d9fe646342b2ac"
+    },
+    {
+      "path": "train/Bell_pepper leaf/IMG_3891.JPG?1492073147.jpg",
+      "hash_hex": "345cce3e10b4788f"
+    },
+    {
+      "path": "train/Bell_pepper leaf/M7JV1.jpg",
+      "hash_hex": "33b3a9e9d452842b"
+    },
+    {
+      "path": "train/Bell_pepper leaf/P4190299aS.jpg",
+      "hash_hex": "43903b4e3c67c51d"
+    },
+    {
+      "path": "train/Bell_pepper leaf/Seminis-Turnpike-Bell-Pepper-1024x756.jpg",
+      "hash_hex": "6ddeb2963c612286"
+    },
+    {
+      "path": "train/Bell_pepper leaf/ac9201ad84e0987e6fdd2589258d72fd.jpg",
+      "hash_hex": "13f6813730576e2a"
+    },
+    {
+      "path": "train/Bell_pepper leaf/b085c28357a5f7839c2dcf582acc9e52.jpg",
+      "hash_hex": "7ec0f800132707ff"
+    },
+    {
+      "path": "train/Bell_pepper leaf/bb2581.jpg",
+      "hash_hex": "50f27b1bb20f8545"
+    },
+    {
+      "path": "train/Bell_pepper leaf/bell%20pepper%20rain%20590x330.jpg",
+      "hash_hex": "17c84a27377c3d21"
+    },
+    {
+      "path": "train/Bell_pepper leaf/dscf1776.jpg",
+      "hash_hex": "6acbb88955097953"
+    },
+    {
+      "path": "train/Bell_pepper leaf/e8199bb0e4a7edf94351ca07a5aadc06.jpg",
+      "hash_hex": "500f6d9ea0452ff4"
+    },
+    {
+      "path": "train/Bell_pepper leaf/ee4ab32985e0f26d556ab9d6ac7d0a35.jpg",
+      "hash_hex": "46a9afb681171f50"
+    },
+    {
+      "path": "train/Bell_pepper leaf/file.php?id=18598&t=1.jpg",
+      "hash_hex": "17583ba497c74e88"
+    },
+    {
+      "path": "train/Bell_pepper leaf/fotolia_4311376_XS.jpg",
+      "hash_hex": "65981f4847acb571"
+    },
+    {
+      "path": "train/Bell_pepper leaf/green-pepper-leaf-parks-3302644.jpg",
+      "hash_hex": "6b0ce5749b3e9803"
+    },
+    {
+      "path": "train/Bell_pepper leaf/green-pepper-leaves-11364990.jpg",
+      "hash_hex": "5055270b16f2ad7c"
+    },
+    {
+      "path": "train/Bell_pepper leaf/image_1500x1500%253E.jpeg?1472959493.jpg",
+      "hash_hex": "1727a978a19d17d0"
+    },
+    {
+      "path": "train/Bell_pepper leaf/img_2509_b.jpg",
+      "hash_hex": "3ddaeea0b2276481"
+    },
+    {
+      "path": "train/Bell_pepper leaf/leaves.jpg",
+      "hash_hex": "163564be356a434e"
+    },
+    {
+      "path": "train/Bell_pepper leaf/leaves11.jpg",
+      "hash_hex": "3dc2b90cc2716bb1"
+    },
+    {
+      "path": "train/Bell_pepper leaf/october-bell-peppers.jpg",
+      "hash_hex": "2d89b3292b32a8e7"
+    },
+    {
+      "path": "train/Bell_pepper leaf/pepper+leaves.JPG.jpg",
+      "hash_hex": "43edacd89a1c0d99"
+    },
+    {
+      "path": "train/Bell_pepper leaf/pepper-plant-leaves-green-bell-pepper-seedlings-growing-in-dark-brown-soil-in-the-sunshine-with-a-white-my-pepper-plant-leaves-are-being-eaten.jpg",
+      "hash_hex": "418c66cbec934ecc"
+    },
+    {
+      "path": "train/Bell_pepper leaf/pepper.jpg",
+      "hash_hex": "47c41d994ec73178"
+    },
+    {
+      "path": "train/Bell_pepper leaf/seeding-peppers-a-1024x768.jpg",
+      "hash_hex": "2cf03b8dc26ea546"
+    },
+    {
+      "path": "train/Bell_pepper leaf/shutterstock_443115826.jpg",
+      "hash_hex": "53a23b96c90634bd"
+    },
+    {
+      "path": "train/Bell_pepper leaf/stock-photo-black-pepper-plant-with-green-berries-and-leaves-555241408.jpg",
+      "hash_hex": "0c0fe28f9c4b9c74"
+    },
+    {
+      "path": "train/Bell_pepper leaf/stock-photo-closeup-of-underside-of-bell-pepper-leaf-isolated-on-white-background-114184570.jpg",
+      "hash_hex": "6ce4c6921e9a19b9"
+    },
+    {
+      "path": "train/Bell_pepper leaf/tomato_bell_pepper_garden_pt3-03.jpg",
+      "hash_hex": "2ebab6e0d00b62e6"
+    },
+    {
+      "path": "train/Bell_pepper leaf/uGz0O.jpg",
+      "hash_hex": "3cf034c82e8ccbe3"
+    },
+    {
+      "path": "train/Bell_pepper leaf/v9hX3.jpg",
+      "hash_hex": "11912c3435e7f5e8"
+    },
+    {
+      "path": "train/Bell_pepper leaf/virus1_600px.jpg",
+      "hash_hex": "418d6db34b9386a5"
+    },
+    {
+      "path": "train/Bell_pepper leaf/white-pepper-plant-white-pepper-plant-piper-black-pepper-white-bell-pepper-plants-for-sale-pepper-plant-has-white-leaves.jpg",
+      "hash_hex": "375bf8e025246633"
+    },
+    {
+      "path": "train/Bell_pepper leaf/xKh6iInh.jpg",
+      "hash_hex": "50870d0fbce36e92"
+    },
+    {
+      "path": "train/Bell_pepper leaf/yellow-leaves-on-pepper-plant-green-bell-plant-yellow-leaf-yellow-curling-leaves-on-pepper-plants.jpg",
+      "hash_hex": "04d9a9a6c1a7cc79"
+    },
+    {
+      "path": "train/Bell_pepper leaf/zT5la.jpg",
+      "hash_hex": "493c69ccd6215ed8"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/100_46341.jpg",
+      "hash_hex": "1b1aa2afa9f26852"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/1058_0.jpeg?itok=OQkdtxgv.jpg",
+      "hash_hex": "3897fc2b21f11a89"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/126689-004-D622CD2F.jpg",
+      "hash_hex": "4f3b6e813459701e"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/12July_mwnews_3-C.jpg",
+      "hash_hex": "454e239d1e588b6d"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/1576389-early%20blight%20symptoms.jpg",
+      "hash_hex": "4af0bcff0a0b684c"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/20020531-early%20blight%20%20starts%20on%20lower%20leaves.jpg",
+      "hash_hex": "16c74168e656dac9"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/20080526-_DSC4211.jpg",
+      "hash_hex": "4b2f05caea0699b5"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/2373320.jpg",
+      "hash_hex": "1f06fa0d865ba255"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/30053_original.jpg",
+      "hash_hex": "106f121f13cb3bc9"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/3606630.jpg",
+      "hash_hex": "5492353fb73d4884"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/5086-early.jpg",
+      "hash_hex": "159371587649bc0f"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/8%20mistakes%204.jpg",
+      "hash_hex": "4730699de8d27a43"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/8950022d45978228d5e44a35183efdb9--tomatoes-dyi.jpg",
+      "hash_hex": "4240c64f0fefad29"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/BCH%20medium%20thumbnail%20for%20upload%20%2836%29.jpg",
+      "hash_hex": "1c136a49b37807be"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/Diseased-Tomato-Plant.jpg",
+      "hash_hex": "31d53e1238dd6d03"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/EBTomato.jpg",
+      "hash_hex": "5a6f3ea67a22414c"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/Early+Blight+-+Tomatoes.jpg",
+      "hash_hex": "2a8bb56eb52b10e8"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/Early-bligh_t.jpg",
+      "hash_hex": "4c102edc339ef02f"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/Early-blight-660x440.jpg",
+      "hash_hex": "4b892cfe12ecf222"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/Early-blight.jpg",
+      "hash_hex": "4c102edc339ef02f"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/Early_Blight_of_Tomato1687.jpg",
+      "hash_hex": "42470afc169979b5"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/Early_blight_1.jpg?1376579808.jpg",
+      "hash_hex": "0cde1ead3c9121f8"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/FS547-2-big.jpg",
+      "hash_hex": "4a13d17c9f62a0ba"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/IMG_0591.jpg",
+      "hash_hex": "3ef8804b7e2998f0"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/IMG_2436w.jpg",
+      "hash_hex": "0eebeaa19a98b905"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/MPC105550.jpg.rendition.largest.ss.jpg",
+      "hash_hex": "219672781ee3c17a"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/Original_e-blight.JPG.rend.hgtvcom.966.725.jpeg.jpg",
+      "hash_hex": "26c80d0deead0d6b"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/Tomato%20early%20blight%20target%20like%20leaf%20spot.jpg",
+      "hash_hex": "4c42b8c4b3ce2779"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/Tomato-Alternaria-Early-Blight.jpg",
+      "hash_hex": "71eb791ccc493c06"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/Tomato-Early-Blight-Leaf-Examples-Cornell-University.jpg",
+      "hash_hex": "6ee01293b1f25f05"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/Tomato-Early-Blight-Leaves-Cornell-University.jpg",
+      "hash_hex": "5089fc86837fd2c8"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/Tomato-Early-Blight-e1513806873934.jpg",
+      "hash_hex": "5ef805858f1e036b"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/Tomato-Early-Blight.jpg",
+      "hash_hex": "5c7d2a9f9aa42341"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/Tomato-blight-large.jpg",
+      "hash_hex": "17987a9b613c87a1"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/Tomato-diseases-prevention-treatment.-Early-blight..jpg",
+      "hash_hex": "50e56c0bcbfa3416"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/Tomato-early-blight_1_1-12wmver.jpg",
+      "hash_hex": "06287ad17a9d70b5"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/august-11-early-leaf-blight-single-leaf.jpg",
+      "hash_hex": "3d38c0a52fdad225"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/b54d0e40027ff5e90e8ba7e1e9abf9bd--garden-guide-garden-ideas.jpg",
+      "hash_hex": "171162d8c7e91a79"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/blog_early_blight_628.jpg",
+      "hash_hex": "1c9551e6d8230db7"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/confused-bacterial-canker-early-blight-zoom.JPG.jpg",
+      "hash_hex": "10537c703b6e0f0f"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/droppedImage_3-1.jpg",
+      "hash_hex": "476cfc40bf04097b"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/dscn3168.jpg",
+      "hash_hex": "0dd2212dc36cdb96"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/ealryblight.jpg",
+      "hash_hex": "17f17062ca88e63e"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/early%20blight%20%283%29.jpg?itok=UMYWI0xr.jpg",
+      "hash_hex": "41114f4e8c383faf"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/early%20blight%20%284%29.jpg?itok=gfK5C193.jpg",
+      "hash_hex": "712c37b823598d8d"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/early-blight-2x.jpg",
+      "hash_hex": "0f1f78b086a7a349"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/early-blight-closeup-sm.jpg",
+      "hash_hex": "5f2d6250e79ce8c0"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/early-blight-in-high-tunnel-tomatoes-19tm74h.jpg",
+      "hash_hex": "08693d0f6bf0f831"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/early-blight-in-tomatoes.jpg",
+      "hash_hex": "065c3ae14b9169be"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/early-blight-of-tomato-tomato-1.jpg",
+      "hash_hex": "03a4a877d714d995"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/early-blight-or-target-spot-alternaria-solani-lesions-on-a-tomato-BH3TH0.jpg",
+      "hash_hex": "50c0391be739fc31"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/early-blight-or-target-spot-alternaria-solani-lesions-on-a-tomato-BY9J8R.jpg",
+      "hash_hex": "54ab649433526dc7"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/early-blight-pp-labeled_orig.jpg",
+      "hash_hex": "5c923d1fb73d0884"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/early-blight1.jpg",
+      "hash_hex": "37d94cc6e80cf035"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/early-tomato-blight.jpg",
+      "hash_hex": "379b42e240e45ecd"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/early_blight_spots_l.jpg",
+      "hash_hex": "7839079f28d8364e"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/early_blight_tomato.jpg",
+      "hash_hex": "7c603646fa91792a"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/earlyblight.jpg",
+      "hash_hex": "4c4e4aaed556ab28"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/earlyblightpotato.jpg",
+      "hash_hex": "1875f2e3f24a8722"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/earlyblightresize.jpg",
+      "hash_hex": "4ea03ab1f81e03de"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/earlyblighttomato.jpg",
+      "hash_hex": "564d601fc6b08dcb"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/ebleafb.jpg",
+      "hash_hex": "530b4b9d23907d8e"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/eblight5.jpg",
+      "hash_hex": "0d85525aabb999d1"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/gn201410308259997ar-jpg.jpg",
+      "hash_hex": "7ba70f5c549810f1"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/halleck_tomato_earlyblight__inline-half.jpg",
+      "hash_hex": "0f1b33f36750e40c"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/p1020083cs.jpg",
+      "hash_hex": "72189d6d72b4894e"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/p1020084s.jpg",
+      "hash_hex": "0c329557e2b6a19d"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/spotonleaf1.jpg",
+      "hash_hex": "4d7639e15219d2f0"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/tomato-blight-phytophthora-infestans-early-stages-on-tomato-plant-b5n952.jpg",
+      "hash_hex": "111dd34efb49a44a"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/tomato-blight-soil-treatment-early-tomato-blight-in-a-microcosm-lower-leaves-curl-up-and-die-bulls-eye-lesions-tomato-fungus-soil-treatment.jpg",
+      "hash_hex": "42c869b7df496416"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/tomato-early-blight-1.jpg",
+      "hash_hex": "7e1b60c63bc9214e"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/tomato_D2b-Early-blight---RPitblado_zoom.jpg",
+      "hash_hex": "10537c323b2e4f0f"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/tomato_blight_early.jpg",
+      "hash_hex": "6b1df20d8c6294e9"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/tomato_early-blight_02_zoom.jpg",
+      "hash_hex": "00a71fecd1722d1b"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/tomato_early-blight_03_zoom.jpg",
+      "hash_hex": "4ad225cbd4af8174"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/tomato_q1hq-early-blight-5052_zoom.jpg",
+      "hash_hex": "2857b52bd625d960"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/tomatoblight.jpg",
+      "hash_hex": "5a6f3ea67a22414c"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/tomatoearlyblight.jpg",
+      "hash_hex": "263666cc719d1cc5"
+    },
+    {
+      "path": "train/Tomato Early blight leaf/web1_copy_early-blight-6-_0.jpg",
+      "hash_hex": "554c2bd007b38ce7"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/128110613-56a6d3633df78cf7729070ad.jpg",
+      "hash_hex": "7c2101ac36e7c6ea"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/140714+%2811%29.JPG.jpg",
+      "hash_hex": "40993f8d11d93a76"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/1b.jpg",
+      "hash_hex": "4085d89e1efa70f8"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/1c421500ddd390c90596ad2cf12d5429.jpg",
+      "hash_hex": "6eb0c1bbb09984f8"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/2010-jul-5-jul-9-03.jpg",
+      "hash_hex": "7cf8881d84b6d236"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/20100824septoria.jpg",
+      "hash_hex": "543569297d286f58"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/2014-08-27%2B-%2BCloser%2BView%2Bof%2BSeptoria%2BLeaf%2BSpot.jpg",
+      "hash_hex": "77d287c2e80c8d99"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/20809116-standard.jpg",
+      "hash_hex": "4e736d304659e48d"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/28018723549_3a16c1467b_b.jpg",
+      "hash_hex": "66c4bcad2784c2ae"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/3-septoria-leaf-blight-n.jpg",
+      "hash_hex": "3fb8c0bf1be840c2"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/32-Septoria-leaf-spot.jpg",
+      "hash_hex": "151e7ab021e7696a"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/3893.jpg",
+      "hash_hex": "54692bb46bc22f0e"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/46-Septoria-leaf-spot.jpg",
+      "hash_hex": "37f2c60ccf0af10c"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/4853086777_bc41d29801.jpg",
+      "hash_hex": "476f2ee0078cb08f"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/49-Septoria-leaf-spot.jpg",
+      "hash_hex": "2e87c0f931dc928b"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/5008922249_880e15c21f.jpg",
+      "hash_hex": "2ae0c58f9e919a99"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/5315825271570432-600x272.jpeg.jpg",
+      "hash_hex": "13d6138873f86237"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/5315825271570432.jpeg.jpg",
+      "hash_hex": "54626d299bdf9290"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/5336411888680960-600x272.jpeg.jpg",
+      "hash_hex": "2318bf1a10f5575c"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/5454635393351680.jpeg.jpg",
+      "hash_hex": "14d87a686fee210e"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/5516100468998144-600x272.jpeg.jpg",
+      "hash_hex": "54c659bdc8594c36"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/5516100468998144.jpeg.jpg",
+      "hash_hex": "40c2297936d6b97c"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/5579e3247db73.image.jpg",
+      "hash_hex": "2ae897349816cee9"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/5775225744523264-600x272.jpeg.jpg",
+      "hash_hex": "4e81c3fc01d27e53"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/5775225744523264.jpeg.jpg",
+      "hash_hex": "0b33737ece898189"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/5866245865865216.jpeg.jpg",
+      "hash_hex": "43fd1c837e5ce005"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/5c77186a4ea326e5495c9d03cd89ce16.jpg",
+      "hash_hex": "59ecb998536d6098"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/6+1+09+019.jpg",
+      "hash_hex": "04adfaf1c5470c1b"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/6078710516023296-600x272.jpeg.jpg",
+      "hash_hex": "44d8f7bce30f3801"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/6078710516023296.jpeg.jpg",
+      "hash_hex": "47d8770f00d1cf94"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/6134794031202304-600x272.jpeg.jpg",
+      "hash_hex": "06beb404130d7fe9"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/6242739939180544.jpeg.jpg",
+      "hash_hex": "48b111799993d49f"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/6336392950972416.jpeg.jpg",
+      "hash_hex": "4fc160f907d1e5a1"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/66e7583ebe11cf0bd06435e4167bd4fd.jpg",
+      "hash_hex": "1e42c8de21ce6bcc"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/BCH%20medium%20thumbnail%20for%20upload%20%2861%29.jpg",
+      "hash_hex": "54e1a5cf98c4aa4d"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/Bean-rust-on-leaves.jpg",
+      "hash_hex": "50273fe8e24b4437"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/EPP-7625Fig-5-143x300.jpg",
+      "hash_hex": "6a6585c79e1a9338"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/IMG_0312_original.jpg",
+      "hash_hex": "5e732eb19c764a20"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/IMG_0863_1500x1500%253E.jpg",
+      "hash_hex": "53f3746b0a602de4"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/IMG_3175.jpg",
+      "hash_hex": "6e0c86c301d5bbc7"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/IMG_4452_1500x1500%253E.JPG?1407883119.jpg",
+      "hash_hex": "123c65f1906dcdcc"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/Leaf%20spot.jpg",
+      "hash_hex": "54692f680e7b183e"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/MPC105550.jpg.rendition.largest.550.jpg",
+      "hash_hex": "219672781ee3c17a"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/PHOTO_1333642732277.jpg",
+      "hash_hex": "405f3d383f0c33cc"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/PHOTO_1333642740144.jpg",
+      "hash_hex": "439de0ccccd67624"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/Sept9-300x225.jpg",
+      "hash_hex": "57b969c77000baa5"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/Septoria%2Bleaf%2Bspot.tomato.JPG.jpg",
+      "hash_hex": "7a4cbc835a3e8a83"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/Septoria+Leaf+Spot.jpg",
+      "hash_hex": "0761789e67689369"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/Septoria-461x346.jpg",
+      "hash_hex": "66c384c3926d996e"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/Septoria-Tomato.jpg",
+      "hash_hex": "6924155af0cf4e36"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/Septoria-leaf-spot-hc.jpg",
+      "hash_hex": "0787cd3e30c6669a"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/Septoria-leaf-spot-on-tomato-FOR-WEB.jpg",
+      "hash_hex": "554e219f141bde29"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/SeptoriaLeaf_T3.jpg",
+      "hash_hex": "4b1f35c6aba69007"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/SeptoriaTomato-B.jpg",
+      "hash_hex": "0ef097e8354a513d"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/Septoria_Leaf_Spot.jpg",
+      "hash_hex": "76e6cc1c82f95b04"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/Septoria_Leaf_Spot_of_Tomato186.jpg",
+      "hash_hex": "1dfa2090e7a15d63"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/Septoria_Leaf_Spot_of_Tomato187.jpg",
+      "hash_hex": "043e7da161d74cd8"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/Septoria_Leaf_Spot_of_Tomato2241-450x300.jpg",
+      "hash_hex": "49bf7a5a5013b8c1"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/Septoria_leaf_spot_tomato.jpg",
+      "hash_hex": "3a9bed789264da20"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/Septoria_tomato_Margaret%20B_p8170755_0002_25004.jpg",
+      "hash_hex": "18e396194f713b70"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/Tom_Sept1.jpg",
+      "hash_hex": "0cb55a4d8e63b938"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/Tom_Sept4.jpg",
+      "hash_hex": "7c58836d97493643"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/Tomato%20bacterial%20spot%20closeup-050S.JPG.jpg",
+      "hash_hex": "172150732be2cc9f"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/Tomato+Problems+Septoria+Leaf+Spot.jpg",
+      "hash_hex": "0ee1f1bfe108f00e"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/Tomato+leaf+spot2.jpg",
+      "hash_hex": "05c838a5253d373f"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/TomatoDisease_IMG_2744_2016Jul01_original.JPG?1472858324.jpg",
+      "hash_hex": "0b9c7ee6c3212dc2"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/Tomato_Septoria_Leaf_Spot.jpg",
+      "hash_hex": "50ca07afb035e6d4"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/b54d0e40027ff5e90e8ba7e1e9abf9bd.jpg",
+      "hash_hex": "171162d8c7e91a79"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/b6ca3f80-cc10-4d4f-be0d-771deb9a4969.jpeg.jpg",
+      "hash_hex": "404a3f97f6a805ba"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/bd0b83af4c5e4b739ccc6c36fa66f141.jpg",
+      "hash_hex": "613d599e234db360"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/bed-4-tomatoes-23jun13.jpg",
+      "hash_hex": "1dc74a2443f465b9"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/bigseptoria01.jpg",
+      "hash_hex": "0fba30d905291afe"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/bnX8Q.jpg",
+      "hash_hex": "1ccab3919aa1d3a5"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/caf212ccf4696675469a0beaa9e57213.jpg",
+      "hash_hex": "0bd7345d23ec2564"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/classic-septoria.jpg",
+      "hash_hex": "0250b8eab8bad32f"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/closeup-of-tomato-leaf-y4af51-1024x768.jpg",
+      "hash_hex": "0e15d5488d2fb437"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/confused-early-blight-septoria-zoom.jpg",
+      "hash_hex": "407d42df42b92de8"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/early+blight+on+leaf+yel+halo+IMG_2313.JPG.jpg",
+      "hash_hex": "01b50f34cb66e9e4"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/eb56b488e349c2de423ab6afbcc4bd5b.jpg",
+      "hash_hex": "59ecb998536d6098"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/gray-leaf-spot.jpg",
+      "hash_hex": "1001fcf89fbc9552"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/img_6564.jpg",
+      "hash_hex": "4da3c42ce6e6f029"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/leafspot-5aba8283642dca003687f6fa.jpg",
+      "hash_hex": "07b846c2fae09cf2"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/septoria+leaf+spota.jpg",
+      "hash_hex": "0fb192121597d778"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/septoria+on+rudbeckia.jpg",
+      "hash_hex": "05a4d0dadc6dac74"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/septoria+tomato.jpg",
+      "hash_hex": "00c6296cf4c7b68f"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/septoria-leaf-spot-2.jpg",
+      "hash_hex": "6daac4c4b2374b58"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/septoria-leaf-spot-in-tomatoes.jpg",
+      "hash_hex": "1ec38d37c29c2339"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/septoria-leaf-spot-on-tomato-1.jpg",
+      "hash_hex": "3c0adbb1d6cc5055"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/septoria-leaf-spot-tomato-1.jpg",
+      "hash_hex": "76b42441a5fde88a"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/septoria-leaf-spot-tomatoes1x2400-17g2jzo.jpg",
+      "hash_hex": "22abd469876e6ac1"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/septoria-leaf-spot-tomatoes2x2400-202yoxg.jpg",
+      "hash_hex": "0897c26e366c3c79"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/septoria-leaf-spot-treatment-leaf-spot-septoria-leaf-spot-soil-treatment-septoria-leaf-spot-tomato-organic-treatment.jpg",
+      "hash_hex": "03a4d1c6fa477551"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/septoria-leafspot-on-tomato-leaf-rp-c.jpg",
+      "hash_hex": "4057a2da29dc7dc4"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/septoria-lycopersici-ascomycota-common-fungal-leaf-disease-of-tomato-picture-id128110611.jpg",
+      "hash_hex": "59d77862e0e0a38e"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/septoria-tomato-leaf.jpg",
+      "hash_hex": "41e02f1fb4d84a2f"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/septoria2_600px.jpg",
+      "hash_hex": "769dd5c1c8a44a47"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/septoria3.jpg",
+      "hash_hex": "1736dfb08a1dc826"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/septoria5.jpg",
+      "hash_hex": "063731c3e21c7f64"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/septoria_leaf_spot_of_tomato-1500x750.jpg",
+      "hash_hex": "58c761833e701ebc"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/septoria_tom_leaves1x1200.jpg",
+      "hash_hex": "166930120ffdb8cd"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/septoria_tom_seedlings2x1200.jpg",
+      "hash_hex": "2a3c3fb06473cd11"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/septoria_tom_seedlings5x1200.jpg",
+      "hash_hex": "107ee3e38215c736"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/septoria_tomato.jpg",
+      "hash_hex": "6d2d135725cf1c21"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/septorialeafspot.jpg",
+      "hash_hex": "7e7c60e03f69a418"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/septorialeafspot2.jpg",
+      "hash_hex": "3be09706de03d81b"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/septorialycopersici_small.jpg",
+      "hash_hex": "3f8194dacac9a545"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/slide21-n.jpg",
+      "hash_hex": "3cc7ca989bcbc302"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/sls1.jpg",
+      "hash_hex": "166ef006ff22ad06"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/tomato%2Bseptoria%2Bleaf%2Bspot2.JPG.jpg",
+      "hash_hex": "2528d2f75cf2e430"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/tomato-badleaves.jpg",
+      "hash_hex": "598f9e7437543230"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/tomato-blight-treatment-blight.jpg",
+      "hash_hex": "2a88551ea7efe828"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/tomato-disease-septoria-leaf-spot-d7e1x9.jpg",
+      "hash_hex": "5a4372c5830edb3a"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/tomato-disease-septoria-leaf-spot-d7e1xe.jpg",
+      "hash_hex": "58e0ea48e71fec41"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/tomato-disease-septoria-leaf-spot-d7e1xm.jpg",
+      "hash_hex": "1a0df552a013ea7e"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/tomato-diseases-1-638.jpg",
+      "hash_hex": "76aec8d097992c26"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/tomato-early-blight-e1437503226856.jpg",
+      "hash_hex": "56a56a46786a791a"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/tomato-leaf-spot-septoria-lycopersici-leaf-spotting-on-tomato-at9jap.jpg",
+      "hash_hex": "1b4d7118e563e436"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/tomato-leaf-spot-septoria-lycopersici-on-a-tomato-leaflet-acg9j5.jpg",
+      "hash_hex": "1e936c1cb66ce164"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/tomato-plant-is-infected-with-septoria-leaf-spot-1.jpg",
+      "hash_hex": "259c11defa6a2c29"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/tomato-plant-is-infected-with-septoria-leaf-spot.jpg",
+      "hash_hex": "490f84780befd6a8"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/tomato-septoria-3-500x384.jpg",
+      "hash_hex": "002e81defd19e33c"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/tomato-septoria-3.jpg",
+      "hash_hex": "6f4f1e680c0c077b"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/tomato-septoria-5-500x384.jpg",
+      "hash_hex": "50244d7c278d1b9f"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/tomato-septoria-5.jpg",
+      "hash_hex": "074f5c6c37920bf0"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/tomato-septoria-leaf-spot--.jpg",
+      "hash_hex": "36d658bb1889872e"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/tomato-septoria-leaf-spot-.jpg",
+      "hash_hex": "3746663a70d38da4"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/tomato-septoria-leaf-spot-600.jpg",
+      "hash_hex": "68a23d837a1eb38c"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/tomato-septoria-leaf-spot.jpg",
+      "hash_hex": "7c08436f133336ba"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/tomato_leaf_spots_1500x1500%253E.jpg",
+      "hash_hex": "5c8361790765f6a2"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/tomato_leaves_300x300%2523.jpg",
+      "hash_hex": "00823f3e3cbcdb62"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/tomato_septoria_05_zoom.jpg",
+      "hash_hex": "4b36272165e8745b"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/tomato_septoria_alternaria_1.jpg",
+      "hash_hex": "21c30fbc0d5df027"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/tomatofactsheet.png.png",
+      "hash_hex": "6924155af14f4e36"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/tomatoseptorialeafspotjpg-788d20798a3c74e7.jpg",
+      "hash_hex": "5cdd2de0367c3250"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/vdu-tomato-sept-eb-285x300.jpg",
+      "hash_hex": "4a53ea8b8dece144"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/web1_copy_tomato-septoria-leaf-spot4.jpg",
+      "hash_hex": "6187e15fbe2c9520"
+    },
+    {
+      "path": "train/Tomato Septoria leaf spot/x3-most-common-types-tomato-blight.jpg.pagespeed.ic.5cLJi6TXEi.jpg",
+      "hash_hex": "513a70906ad5aee6"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/05-069f1.jpg",
+      "hash_hex": "1b837d7d20254567"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/05-069f12.jpg",
+      "hash_hex": "407e03c82f887dee"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/05-069f9.jpg",
+      "hash_hex": "45bf28708735e48b"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/10-3-bacterial-speck-on-tomato-RON.jpg",
+      "hash_hex": "4e11137e664b9995"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/110608-01-8356c-lg.jpg",
+      "hash_hex": "4b095a166ed3acd2"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/13582051_f520.jpg",
+      "hash_hex": "3ca6410f5737254b"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/250?cb=20100819110637.jpg",
+      "hash_hex": "65249a9859b957a6"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/266914753eb19d87b80567baed1a0f66.jpg",
+      "hash_hex": "54563cd038873f0f"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/30290.jpg",
+      "hash_hex": "0b077f7e68107cb0"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/3182.jpg",
+      "hash_hex": "0e920d150fabd5f8"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/38849847120_7ae02bd6c3_b.jpg",
+      "hash_hex": "1fcf09b25ad100fc"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/39765006175_e2f0da764d_b.jpg",
+      "hash_hex": "15976f70279146c5"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/3bacterial-canker1.jpg",
+      "hash_hex": "7d8e32d564ae9091"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/4-6%20Keep%20bacterial%20diseasesMARY%20-%20D.jpg",
+      "hash_hex": "4bde72c42e349932"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/5114949114265600-600x272.jpeg.jpg",
+      "hash_hex": "6ff0fc696810f809"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/59380.jpg",
+      "hash_hex": "21e847fbc5b05c07"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/71c944d61b08f6373a9a38d3c250cb2e.jpg",
+      "hash_hex": "034e5da78b24bf06"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/BCH%20medium%20thumbnail%20for%20upload%20%2814%29.jpg",
+      "hash_hex": "290a6252de73a9da"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/BCH%20small%20thumbnail%20for%20upload%20%2814%29.jpg",
+      "hash_hex": "290a6252de73a9da"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/Bacterial+Speck+-+Tomatoes.jpg",
+      "hash_hex": "2bc91cc01becf436"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/Bacterial+Spot+-+Tomatoes.jpg",
+      "hash_hex": "272fc3c0f8b494b1"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/Bacterial-Leaf-Spot-2.jpg",
+      "hash_hex": "26f53c5c67422327"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/Bacterial-Spot-of-Tomato-Img-2.jpg",
+      "hash_hex": "4ce42ca3332cbd69"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/Bacterial-speck-tomato-leaves.jpg",
+      "hash_hex": "4203af4fad6a5a94"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/Bacterial-spot-on-tomato-leaves.jpg",
+      "hash_hex": "0c4ca02eb3736cbd"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/Bacterial-spot-tomato.jpg",
+      "hash_hex": "169283696b3aaaba"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/BacterialSpot06.jpg",
+      "hash_hex": "5db29fad0f181115"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/BacterialSpot07.jpg",
+      "hash_hex": "1b80e0ed9f1e9931"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/Bacterial_spots1300.jpg",
+      "hash_hex": "5f0765c8a0606dd7"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/Bacterial_spots2276.jpg",
+      "hash_hex": "058f64b2d2e18eb6"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/Bacterial_spots2277.jpg",
+      "hash_hex": "533e2c0bd0d89f85"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/Bacterial_spots562.jpg",
+      "hash_hex": "6ea1b44b8351e9b1"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/Bacterial_spots586.jpg",
+      "hash_hex": "2235fd780ccda526"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/Canker-GHTom-CAG-leaf-collapse-copy-50-QUALITY-1ur7cyk.jpg",
+      "hash_hex": "425d37619076b353"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/CankerFoliar-copy-50-QUALITY-122b09b.jpg",
+      "hash_hex": "07e3d79090b73a45"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/CankerRhiemsFiring1-copy-50-QUALITY-16lcw30.jpg",
+      "hash_hex": "05d5137339535bc2"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/FS547-4-big.jpg",
+      "hash_hex": "57b969c77000baa5"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/Figure-1-6.jpg",
+      "hash_hex": "4395492dad7e0c66"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/Figure-3-7.jpg",
+      "hash_hex": "52436b7ba0c60fa5"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/IMG_2348.jpg",
+      "hash_hex": "0305957f2abd54e4"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/IN0335.jpg",
+      "hash_hex": "143fcc0c5b8347a7"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/Jeter%20Mtn%20Farm_7053.JPG.jpg",
+      "hash_hex": "00cd1e7872674f36"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/Leaf%2Bspot%2B1000.jpg",
+      "hash_hex": "03010bfdfb957294"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/Leaf%2Bsymptoms%2BMDA.jpg",
+      "hash_hex": "38cf1e2d52e42974"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/Leaf-Spot-300x253.jpg",
+      "hash_hex": "7afa22e2b99b1901"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/Leaf-spots-on-tomato-leaves-Credits-Hank-Dankers_Q320.jpg",
+      "hash_hex": "071f17b9ea4426c5"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/Leafspotx450xBugwood.jpg",
+      "hash_hex": "2a92bde36358511d"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/LyraEDISServlet.jpg",
+      "hash_hex": "1d96165e5ba86a58"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/Paret-Fig-1-tomato-bacterial-leaf-spot.jpg",
+      "hash_hex": "5c6b267022ec9b47"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/Pest2371.jpg",
+      "hash_hex": "5c657a331b8b0687"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/RyBx7MH.jpg",
+      "hash_hex": "172150732be2cc9f"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/TC3.jpg",
+      "hash_hex": "516934c0ce95f35a"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/TC6-300x194.jpg",
+      "hash_hex": "541f782771c71b84"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/Tomato%20bacterial%20canker.JPG.jpg",
+      "hash_hex": "013e2e325f6b50da"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/Tomato%20greenhouse%20phythotoxicity03F.JPG.jpg",
+      "hash_hex": "05cb5d29d0e43c37"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/Tomato-Canker-Marginal-Necrosis-Leaf-GH-Guat-50-QUALITY-10e6dzu.jpg",
+      "hash_hex": "1604dd5ccd13a793"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/Tomato2_original.JPG?1472597932.jpg",
+      "hash_hex": "0ed55c8e6d930a69"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/TomatoBacterialSpot2.jpg",
+      "hash_hex": "607e438a5b4d4dd4"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/a3fb24f84fe70e5d37352d13106531d6.jpg",
+      "hash_hex": "6e97706e8338864b"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/alter_cank2-150x150.jpg",
+      "hash_hex": "179c5657479f0780"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/b-speck.jpg",
+      "hash_hex": "2395075ba0af685b"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/bac-canker.jpg",
+      "hash_hex": "38d424e76965fc28"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/bac-spot.jpg",
+      "hash_hex": "54993dc31857b1c5"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/bac.jpg",
+      "hash_hex": "3124b33a3b2a2a9f"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/bac_spot1-300x298.jpg",
+      "hash_hex": "24e6da168349e95e"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/bac_spot_tomato_leaf_l.jpg",
+      "hash_hex": "5ec329b59a2e1742"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/bact-spot-leaf-big.jpg",
+      "hash_hex": "407f428a4b4f4dd5"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/bacterial%20leaf%20spot.jpg",
+      "hash_hex": "3a16dea6d026d5a1"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/bacterial-canker3x2400-2ia1kgd.jpg",
+      "hash_hex": "145158da4c76e2f6"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/bacterial-canker4x640-1nz1vm7.jpg",
+      "hash_hex": "5cdc615ecc6628b4"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/bacterial-leaf-spot.jpg",
+      "hash_hex": "41f548813f651f6c"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/bacterial-speck-tomato-2.jpg",
+      "hash_hex": "467560038f17e54f"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/bacterial-speck-tomato-3.jpg",
+      "hash_hex": "5baf22b4e43d48a4"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/bacterial-speck-tomato1x2400-275mmny.jpg",
+      "hash_hex": "319ff56c08f8c312"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/bacterial-spot-of-tomato-6-638.jpg",
+      "hash_hex": "6bb3b464956ac84c"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/bacterial-spot-of-tomato-7-638.jpg",
+      "hash_hex": "6be4b46bc81d4998"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/bacterialLeafSpot04-xqxm03.jpg",
+      "hash_hex": "599866673b0964ec"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/bacterialLeafSpot07-2jqdlmz.jpg",
+      "hash_hex": "779a0707646da629"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/bacterialSpeck03510339f27656b-1scmgh1.jpg",
+      "hash_hex": "05b2aff90509f654"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/bacterialspottomato2.jpg",
+      "hash_hex": "1ff048036b0afaad"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/bc34aec4ea7f60a64e380fda44c2f380.jpg",
+      "hash_hex": "196530890efe1de3"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/beg.jpg",
+      "hash_hex": "25cdd6aa0b54aaaa"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/clothes014.jpg",
+      "hash_hex": "4112fce38b7e2895"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/droppedImage_3.jpg",
+      "hash_hex": "51c75afde2309324"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/image3_original.JPG?1472755422.jpg",
+      "hash_hex": "79d82b3a34d4c784"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/image5_300x300%2523.JPG?1472755422.jpg",
+      "hash_hex": "0d3c3d1aca1b167c"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/kg32-beefsteak-tomatoes-08_lg.jpg",
+      "hash_hex": "573f4584617079c3"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/latest?cb=20100808132744.jpg",
+      "hash_hex": "6e31a5c495cc9e1a"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/leaf-spot3-big.jpg",
+      "hash_hex": "51ca7ecca331e6c0"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/my-plant-has-brown-spots-leaf-spot-and-canker-on-dogwood.jpg",
+      "hash_hex": "34233c6f5ec66462"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/patarea-bacteriana-frunzelor-pseudomonas-syringae-maculicola-31_5_2.jpg",
+      "hash_hex": "7ebafce800f808b4"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/pddl-highlights-fig-1-bact-spot.jpg",
+      "hash_hex": "4eb1c4e69d443db0"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/photo-1.jpg",
+      "hash_hex": "29b07067c2da9e39"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/photo-764060.JPG.jpg",
+      "hash_hex": "281b37ea19daa296"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/pp1244-05.jpeg.jpg",
+      "hash_hex": "6ae8d34b0b14fcc2"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/stock-photo-bacterial-spot-on-tomato-559799107.jpg",
+      "hash_hex": "1b85b26aad72903d"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/tomato-plant-diseases-identification-leaf-spot-tomato-disease-tomato-plant-fungus-identification.jpg",
+      "hash_hex": "2ee1a83ef2111ad6"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/tomato-plant-leaves-brown-spots-tomato-leaves-older-ones-with-spots.jpg",
+      "hash_hex": "078335e69794e2a5"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/tomato1A.jpg",
+      "hash_hex": "746852af5152ebe0"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/tomato_bacterial-speck_03_zoom.jpg",
+      "hash_hex": "05c00f2b59bbead2"
+    },
+    {
+      "path": "train/Tomato leaf bacterial spot/tomato_xanthomonas_foliage.jpg",
+      "hash_hex": "42981f37dcc5e486"
+    },
+    {
+      "path": "train/Tomato leaf late blight/118A_Tom_Late.jpg",
+      "hash_hex": "28f61d018d6c5aeb"
+    },
+    {
+      "path": "train/Tomato leaf late blight/20150619d.jpg",
+      "hash_hex": "0e0593da957aad43"
+    },
+    {
+      "path": "train/Tomato leaf late blight/2017-08-27%2B-%2BLate%2BBlight%2Bon%2BGypsy%2B1.jpg",
+      "hash_hex": "699227caa4033cf7"
+    },
+    {
+      "path": "train/Tomato leaf late blight/5816170621_e1cce08736_z.jpg",
+      "hash_hex": "484d7fb6b1881ec1"
+    },
+    {
+      "path": "train/Tomato leaf late blight/600.jpg",
+      "hash_hex": "6883ce4dd6339e60"
+    },
+    {
+      "path": "train/Tomato leaf late blight/7262-drought.jpg",
+      "hash_hex": "01a74c37e34f2e2c"
+    },
+    {
+      "path": "train/Tomato leaf late blight/924977LateBlightLeaf.jpg",
+      "hash_hex": "62e21df848c6bc1b"
+    },
+    {
+      "path": "train/Tomato leaf late blight/August-17-2012-Supplemental-6.jpg",
+      "hash_hex": "0e9726c09f6e23b4"
+    },
+    {
+      "path": "train/Tomato leaf late blight/F%294.jpg",
+      "hash_hex": "0c34369a92e7e956"
+    },
+    {
+      "path": "train/Tomato leaf late blight/FS547-6-big.jpg",
+      "hash_hex": "6ec294edb0d650a5"
+    },
+    {
+      "path": "train/Tomato leaf late blight/Fig.%2014_opta.jpg",
+      "hash_hex": "424f6f5f3e248590"
+    },
+    {
+      "path": "train/Tomato leaf late blight/IMG_1526.jpg",
+      "hash_hex": "7dd1cc1db01193d1"
+    },
+    {
+      "path": "train/Tomato leaf late blight/IMG_2254.JPG.jpg",
+      "hash_hex": "63fa648b2809bb8b"
+    },
+    {
+      "path": "train/Tomato leaf late blight/IMG_4182.JPG.jpg",
+      "hash_hex": "18bdf5815319e92c"
+    },
+    {
+      "path": "train/Tomato leaf late blight/IMG_5368.jpg",
+      "hash_hex": "6f56c02c96529b8d"
+    },
+    {
+      "path": "train/Tomato leaf late blight/IMG_5813.jpg",
+      "hash_hex": "78980c4dc03ed4df"
+    },
+    {
+      "path": "train/Tomato leaf late blight/LB-2-225x300.jpg",
+      "hash_hex": "4b327482d0d58afe"
+    },
+    {
+      "path": "train/Tomato leaf late blight/LBleaf2INIA_0.jpg",
+      "hash_hex": "57969ed0f00cc86e"
+    },
+    {
+      "path": "train/Tomato leaf late blight/Late%20blight%20tomato1.jpg",
+      "hash_hex": "6100781fce833ff1"
+    },
+    {
+      "path": "train/Tomato leaf late blight/Late-Blight-A.jpg",
+      "hash_hex": "48b7236807333bf8"
+    },
+    {
+      "path": "train/Tomato leaf late blight/Late-Blight-on-Tomato-4JDill.jpg",
+      "hash_hex": "37f56051865c9c8e"
+    },
+    {
+      "path": "train/Tomato leaf late blight/Late-blight-foliar-leasion-on-tomato.jpg",
+      "hash_hex": "19844759a71d82df"
+    },
+    {
+      "path": "train/Tomato leaf late blight/Late-blight-on-a-tomato-leaf.jpg",
+      "hash_hex": "01427ddaac457a57"
+    },
+    {
+      "path": "train/Tomato leaf late blight/Late-blight-symptoms-on-tomato-leaves-1r3uhy2.jpg",
+      "hash_hex": "45f1f3e0c4193587"
+    },
+    {
+      "path": "train/Tomato leaf late blight/Late-blight-tomato-leaf-VikramBisht-MBag.jpg",
+      "hash_hex": "5ff0b01c6c939474"
+    },
+    {
+      "path": "train/Tomato leaf late blight/LateBlight-Leaflet-Large-Spot_9005-ROTATED-sbzntn.jpg",
+      "hash_hex": "54a52b4cb59552d9"
+    },
+    {
+      "path": "train/Tomato leaf late blight/LateBlight-Tomato-JJ-2009-17nxg4q.jpg",
+      "hash_hex": "1298010307dfeff3"
+    },
+    {
+      "path": "train/Tomato leaf late blight/LateBlightLeaf.jpg",
+      "hash_hex": "62e21df848c6bc1b"
+    },
+    {
+      "path": "train/Tomato leaf late blight/LateBlt09_05.jpg",
+      "hash_hex": "27fe6e52e324184a"
+    },
+    {
+      "path": "train/Tomato leaf late blight/LateBlt_FromRusinek.jpg",
+      "hash_hex": "7080e989f35614f7"
+    },
+    {
+      "path": "train/Tomato leaf late blight/Late_Blight_2.jpg",
+      "hash_hex": "64463cda92396d95"
+    },
+    {
+      "path": "train/Tomato leaf late blight/Late_blight_on_tomato_leaf_%287871756748%29.jpg",
+      "hash_hex": "15b772c26e6a5384"
+    },
+    {
+      "path": "train/Tomato leaf late blight/Pest2369.jpg",
+      "hash_hex": "7c7c83a0cc93c42f"
+    },
+    {
+      "path": "train/Tomato leaf late blight/TOMATO%20LATE%20BLIGHT%20ON%20LEAF.jpg",
+      "hash_hex": "46236ed1bd09d235"
+    },
+    {
+      "path": "train/Tomato leaf late blight/ToamtoLateBlight3-Version-3-oohvze.jpg",
+      "hash_hex": "552a6e9d9a54d88a"
+    },
+    {
+      "path": "train/Tomato leaf late blight/Tomato%20late%20blight%20lesion%20closeup%2013F.JPG.jpg",
+      "hash_hex": "47003bfe481770cf"
+    },
+    {
+      "path": "train/Tomato leaf late blight/Tomato-Late-BlightBM.jpg",
+      "hash_hex": "53b00fd4f96a9095"
+    },
+    {
+      "path": "train/Tomato leaf late blight/Tomato-late-blight-leaf-Margaret-McGrath-Cornell-Bugwood.jpg",
+      "hash_hex": "58c635ca74897639"
+    },
+    {
+      "path": "train/Tomato leaf late blight/TomatoBlight.JPG.jpg",
+      "hash_hex": "0ecc2f6d2a02f56a"
+    },
+    {
+      "path": "train/Tomato leaf late blight/TomatoLateBlight-3-Underside-2ebj05b-300x225.jpg",
+      "hash_hex": "554b4a4d93a685b3"
+    },
+    {
+      "path": "train/Tomato leaf late blight/TomatoLateBlightTop.jpg",
+      "hash_hex": "7ac2963cc933e40b"
+    },
+    {
+      "path": "train/Tomato leaf late blight/Tomato_Blight_Leaves.JPG.jpg",
+      "hash_hex": "617e76e39b8050e8"
+    },
+    {
+      "path": "train/Tomato leaf late blight/a7710b5901ba1f8e9759ef7576cd9f09.jpg",
+      "hash_hex": "1cd870fcdc0636d1"
+    },
+    {
+      "path": "train/Tomato leaf late blight/dsc_4621c.jpg",
+      "hash_hex": "5d1fa10e4897e887"
+    },
+    {
+      "path": "train/Tomato leaf late blight/dsc_4624s.jpg",
+      "hash_hex": "1d62655b9ead3824"
+    },
+    {
+      "path": "train/Tomato leaf late blight/dsc_8140cs.jpg",
+      "hash_hex": "0cc94aad73b2964d"
+    },
+    {
+      "path": "train/Tomato leaf late blight/gardening-moisture-lateblight-tomato-leaf.jpg",
+      "hash_hex": "029ddc6c627454fa"
+    },
+    {
+      "path": "train/Tomato leaf late blight/late-blight-TomC2-10.jpg",
+      "hash_hex": "3f988160ab3d66e1"
+    },
+    {
+      "path": "train/Tomato leaf late blight/late-blight-fungicides.jpg",
+      "hash_hex": "7d698b2d70e035d0"
+    },
+    {
+      "path": "train/Tomato leaf late blight/late-blight-phytophthora-infestans-damage-to-tomato-leaves-and-fruit-cmnxnf.jpg",
+      "hash_hex": "0fe0744ea339ba26"
+    },
+    {
+      "path": "train/Tomato leaf late blight/late-blight-tom-leaf.jpg",
+      "hash_hex": "714c8fa696994c33"
+    },
+    {
+      "path": "train/Tomato leaf late blight/late-blight-tomato-leaf.jpg",
+      "hash_hex": "2a3592fadaed8601"
+    },
+    {
+      "path": "train/Tomato leaf late blight/late-blight-tomato.jpg",
+      "hash_hex": "52a71e183f58f306"
+    },
+    {
+      "path": "train/Tomato leaf late blight/late_blight1.jpg",
+      "hash_hex": "541778c2675867cc"
+    },
+    {
+      "path": "train/Tomato leaf late blight/late_blight_2013_longisland1x1200.jpg",
+      "hash_hex": "29931ed2e4ac319e"
+    },
+    {
+      "path": "train/Tomato leaf late blight/late_blight_2013_longisland2x1200.jpg",
+      "hash_hex": "57b668c0b84aaf0b"
+    },
+    {
+      "path": "train/Tomato leaf late blight/late_blight_drought_leaves1x1200.jpg",
+      "hash_hex": "6d85c078dee92343"
+    },
+    {
+      "path": "train/Tomato leaf late blight/late_blight_drought_leavescuux1200.jpg",
+      "hash_hex": "25f2929e3991c347"
+    },
+    {
+      "path": "train/Tomato leaf late blight/late_blight_tomato_leaf.jpg",
+      "hash_hex": "1f3b1b926a0dc4e1"
+    },
+    {
+      "path": "train/Tomato leaf late blight/late_blight_tomato_leaf1x1200.jpg",
+      "hash_hex": "4d32099837badd70"
+    },
+    {
+      "path": "train/Tomato leaf late blight/late_blight_tomato_leaf5x12001-650x305.jpg",
+      "hash_hex": "01c4513c6e379abb"
+    },
+    {
+      "path": "train/Tomato leaf late blight/late_blight_tomato_leaf5x12001.jpg",
+      "hash_hex": "11e5741ba5821d3f"
+    },
+    {
+      "path": "train/Tomato leaf late blight/late_blight_tomato_leaf_.jpg",
+      "hash_hex": "4a8f326b81cd22f3"
+    },
+    {
+      "path": "train/Tomato leaf late blight/late_blight_tomato_leaf_sporex1200.jpg",
+      "hash_hex": "74b4247e2661495f"
+    },
+    {
+      "path": "train/Tomato leaf late blight/late_blight_tomato_leavesx500.jpg",
+      "hash_hex": "16f1b8238734c9b6"
+    },
+    {
+      "path": "train/Tomato leaf late blight/late_blight_tomato_transplant2x1200.jpg",
+      "hash_hex": "52b6793837194e13"
+    },
+    {
+      "path": "train/Tomato leaf late blight/late_blight_tomato_unusual-symptomsx1200.jpg",
+      "hash_hex": "45a388b4b74299dd"
+    },
+    {
+      "path": "train/Tomato leaf late blight/lateblight2.jpg",
+      "hash_hex": "1fe82d9463b14ca6"
+    },
+    {
+      "path": "train/Tomato leaf late blight/lateblightTom_lesion.jpg",
+      "hash_hex": "4897f5d1554c6e09"
+    },
+    {
+      "path": "train/Tomato leaf late blight/lateblightTom_lesion3.jpg",
+      "hash_hex": "087238853ef476ba"
+    },
+    {
+      "path": "train/Tomato leaf late blight/lb2.jpg",
+      "hash_hex": "7936cb3392dd2184"
+    },
+    {
+      "path": "train/Tomato leaf late blight/lb_leaf_lesions2x1200.jpg",
+      "hash_hex": "52e1346b615769a6"
+    },
+    {
+      "path": "train/Tomato leaf late blight/lb_leaf_lesions3x1200.jpg",
+      "hash_hex": "40f00d91bce672ed"
+    },
+    {
+      "path": "train/Tomato leaf late blight/lb_leaf_lesions4x1200.jpg",
+      "hash_hex": "47e322f614dcab03"
+    },
+    {
+      "path": "train/Tomato leaf late blight/lbleaf.jpg",
+      "hash_hex": "45fe46b01c782717"
+    },
+    {
+      "path": "train/Tomato leaf late blight/p1020076cs.jpg",
+      "hash_hex": "6b0593b7396a608d"
+    },
+    {
+      "path": "train/Tomato leaf late blight/photo-2.jpg",
+      "hash_hex": "46193f6130b9a5d6"
+    },
+    {
+      "path": "train/Tomato leaf late blight/photo-9.jpg",
+      "hash_hex": "5a302f2f79a52171"
+    },
+    {
+      "path": "train/Tomato leaf late blight/stock-photo-tomato-plants-infected-by-the-late-blight-plant-pathogen-phytophthora-infestans-macro-539209615.jpg",
+      "hash_hex": "1c51705c9763cd5a"
+    },
+    {
+      "path": "train/Tomato leaf late blight/symptoms_of_late_blight.jpg2__0.jpg",
+      "hash_hex": "554b4a4d93a685b3"
+    },
+    {
+      "path": "train/Tomato leaf late blight/symptoms_of_late_blight_0.jpg",
+      "hash_hex": "037f42aaf32354e4"
+    },
+    {
+      "path": "train/Tomato leaf late blight/tomato+blight.jpg",
+      "hash_hex": "7eb9841b7a8e60e0"
+    },
+    {
+      "path": "train/Tomato leaf late blight/tomato-blight-phytophthora-infestans-close-up-of-infected-leaf-b5n95x.jpg",
+      "hash_hex": "55dfa104fc0ad07c"
+    },
+    {
+      "path": "train/Tomato leaf late blight/tomato-late-blight-conn-2015-137c.jpg",
+      "hash_hex": "5de2475af0c11e2c"
+    },
+    {
+      "path": "train/Tomato leaf late blight/tomato-late-blight-conn-2015-139rcs.jpg",
+      "hash_hex": "5bb693e03cc31c83"
+    },
+    {
+      "path": "train/Tomato leaf late blight/tomato-late-blight-foliar-lesions_Scot-Nelson_CC-BY-SA-2.0.jpg",
+      "hash_hex": "4fc3708b92570ba5"
+    },
+    {
+      "path": "train/Tomato leaf late blight/tomato-late-blight-leaf-61-3x32.jpg",
+      "hash_hex": "5fdf2b1a842d08a6"
+    },
+    {
+      "path": "train/Tomato leaf late blight/tomato-late-blight-phytophthora-infestans-lesions-and-damage-on-tomato-bh3w9j.jpg",
+      "hash_hex": "1751704bbe5ee051"
+    },
+    {
+      "path": "train/Tomato leaf late blight/tomato-late-blight-phytophthora-infestans-lesions-on-greenhouse-grown-ATA11J.jpg",
+      "hash_hex": "6d930fbcd3871481"
+    },
+    {
+      "path": "train/Tomato leaf late blight/tomato-late-blight-phytophthora-infestans-mycelium-and-lesions-on-a15yr2.jpg",
+      "hash_hex": "429a6d67a76d8c12"
+    },
+    {
+      "path": "train/Tomato leaf late blight/tomato-late-blight-phytophthora-infestans-necrosis-sporulation-on-a-tomato-leaf-underside-X5YDDP.jpg",
+      "hash_hex": "148c4e1a7ee4cb96"
+    },
+    {
+      "path": "train/Tomato leaf late blight/tomato-late-blight-phytophthora-infestans-necrosis-sporulation-on-a-tomato-leaf-underside-XA233C.jpg",
+      "hash_hex": "5fbf6c694a068d01"
+    },
+    {
+      "path": "train/Tomato leaf late blight/tomato-late-blight-phytophthora-infestans-on-tomato-leaves-a15ym0.jpg",
+      "hash_hex": "5243ee4cb526ec1a"
+    },
+    {
+      "path": "train/Tomato leaf late blight/tomato-late-blight-sporulation-on-a-tomato-leaflet-picture-id81781370?s=612x612.jpg",
+      "hash_hex": "5e192960c3979f49"
+    },
+    {
+      "path": "train/Tomato leaf late blight/tomato.early.blightH.jpg",
+      "hash_hex": "118aafe33865327c"
+    },
+    {
+      "path": "train/Tomato leaf late blight/tomato_D33a-Late-blight-015-OMAFHRT_zoom.jpg",
+      "hash_hex": "49233386adcc14fb"
+    },
+    {
+      "path": "train/Tomato leaf late blight/tomato_late-blight_01_zoom.jpg",
+      "hash_hex": "0dac37edf182ec40"
+    },
+    {
+      "path": "train/Tomato leaf late blight/tomato_late-blight_03_zoom.jpg",
+      "hash_hex": "4e0f653213791573"
+    },
+    {
+      "path": "train/Tomato leaf late blight/tomato_late-blight_04_zoom.jpg",
+      "hash_hex": "0c329557e2b6a19d"
+    },
+    {
+      "path": "train/Tomato leaf late blight/tomato_late-blight_05_zoom.jpg",
+      "hash_hex": "1ab4d2934b460f1f"
+    },
+    {
+      "path": "train/Tomato leaf/003.JPG.jpg",
+      "hash_hex": "2d2d4cabc849769a"
+    },
+    {
+      "path": "train/Tomato leaf/009-e1373768789869.jpg",
+      "hash_hex": "3f14cb5f48da6822"
+    },
+    {
+      "path": "train/Tomato leaf/100_8283.jpg",
+      "hash_hex": "4671c6713696278d"
+    },
+    {
+      "path": "train/Tomato leaf/15481477375.jpg",
+      "hash_hex": "15149cb3a96c6373"
+    },
+    {
+      "path": "train/Tomato leaf/1686.jpg",
+      "hash_hex": "0ac5fce4b7b0830b"
+    },
+    {
+      "path": "train/Tomato leaf/1688.jpg",
+      "hash_hex": "1d874d8bb348a695"
+    },
+    {
+      "path": "train/Tomato leaf/17371378-tomato-leaf.jpg",
+      "hash_hex": "33c7ce388c99c919"
+    },
+    {
+      "path": "train/Tomato leaf/2013-08-20-03.jpg",
+      "hash_hex": "199a2ddc32a086df"
+    },
+    {
+      "path": "train/Tomato leaf/2013-08-20-04.jpg",
+      "hash_hex": "440e69f84beb8764"
+    },
+    {
+      "path": "train/Tomato leaf/20130609_151253_zpsc7d93f62.jpg",
+      "hash_hex": "2b8b1d709e681dc9"
+    },
+    {
+      "path": "train/Tomato leaf/20140818-tomato-sauce-vicky-wasik-1.jpg",
+      "hash_hex": "55d1396f2cd8c283"
+    },
+    {
+      "path": "train/Tomato leaf/2015-09-17-01.jpg",
+      "hash_hex": "513260564ecd0ff9"
+    },
+    {
+      "path": "train/Tomato leaf/20160428_080421.jpg",
+      "hash_hex": "53f02f903629fc51"
+    },
+    {
+      "path": "train/Tomato leaf/9bfac1dea7f401e3b379dab33f535bb4.jpg",
+      "hash_hex": "6a2c5a42b59394dd"
+    },
+    {
+      "path": "train/Tomato leaf/Bacterial-leaf-spot-transplants1.jpg",
+      "hash_hex": "1271b1751eda720b"
+    },
+    {
+      "path": "train/Tomato leaf/Basil%2Binfected%2Bby%2BTomato%2BSpotted%2BWilt%2BVirus.jpg",
+      "hash_hex": "25d826bf9ab22519"
+    },
+    {
+      "path": "train/Tomato leaf/CTG514794.jpg",
+      "hash_hex": "449012da3f356be6"
+    },
+    {
+      "path": "train/Tomato leaf/DSCN1016.JPG.jpg",
+      "hash_hex": "11f4080f09b57e9f"
+    },
+    {
+      "path": "train/Tomato leaf/Fig-2.jpg",
+      "hash_hex": "3a552ab5d0a11ef2"
+    },
+    {
+      "path": "train/Tomato leaf/IMG_2061.JPG.jpg",
+      "hash_hex": "6fd6023478632bb4"
+    },
+    {
+      "path": "train/Tomato leaf/IMG_3011.jpg",
+      "hash_hex": "7d852ca6905a56b9"
+    },
+    {
+      "path": "train/Tomato leaf/IMG_3192.JPG.jpg",
+      "hash_hex": "38b5165a4fc6da60"
+    },
+    {
+      "path": "train/Tomato leaf/L.peruv-assort.jpg",
+      "hash_hex": "2bf4b089c7537036"
+    },
+    {
+      "path": "train/Tomato leaf/Leaves-of-Tomato.jpg",
+      "hash_hex": "43c63f356483968d"
+    },
+    {
+      "path": "train/Tomato leaf/PxWBE.jpg",
+      "hash_hex": "719c2da42f0f7492"
+    },
+    {
+      "path": "train/Tomato leaf/Tomato%2Bleaf.jpg",
+      "hash_hex": "48cb42d2973fc9c2"
+    },
+    {
+      "path": "train/Tomato leaf/curling-issues.jpg",
+      "hash_hex": "195b8935c9496e96"
+    },
+    {
+      "path": "train/Tomato leaf/depositphotos_120361722-stock-photo-tomato-leaf-closeup.jpg",
+      "hash_hex": "2fcbc0929724cd2d"
+    },
+    {
+      "path": "train/Tomato leaf/depositphotos_143371585-stock-photo-tomato-leaf-closeup-isolated-on.jpg",
+      "hash_hex": "3cc2c4bc73813dca"
+    },
+    {
+      "path": "train/Tomato leaf/depositphotos_7182856-stock-photo-tomato-leaf.jpg",
+      "hash_hex": "6c3b85c1921c3f33"
+    },
+    {
+      "path": "train/Tomato leaf/flies.jpg",
+      "hash_hex": "40f405d2ff0bc2e5"
+    },
+    {
+      "path": "train/Tomato leaf/fpls-08-01602-g001.jpg",
+      "hash_hex": "36b3c30a855c97a9"
+    },
+    {
+      "path": "train/Tomato leaf/happier-inside.jpg",
+      "hash_hex": "59a41be9b412cb1e"
+    },
+    {
+      "path": "train/Tomato leaf/img_1028.jpg",
+      "hash_hex": "44b8d5da1166d9a6"
+    },
+    {
+      "path": "train/Tomato leaf/img_6635.jpg",
+      "hash_hex": "45dd4a0e73e6190b"
+    },
+    {
+      "path": "train/Tomato leaf/late_blight_tomato_leaf4x1200.jpg",
+      "hash_hex": "1fd1a10c1c5dfc91"
+    },
+    {
+      "path": "train/Tomato leaf/mortgage-lifter-yellow-leaves-2.jpg",
+      "hash_hex": "0f97bf85184ab885"
+    },
+    {
+      "path": "train/Tomato leaf/p1011399.jpg",
+      "hash_hex": "3cf17400b3bf3898"
+    },
+    {
+      "path": "train/Tomato leaf/russian-2-319-dt-2010-leaves-high-tunnel-9-29-2014-c.jpg",
+      "hash_hex": "51b6b0e15e7116d4"
+    },
+    {
+      "path": "train/Tomato leaf/single-a-green-leaf-of-tomato-picture-id496662675?k=6&m=496662675&s=612x612&w=0&h=6zKfv022H_9cLQSIR_kpcOAlTeg1eIVtLBbc80PQA7Y=.jpg",
+      "hash_hex": "643995c6da96851b"
+    },
+    {
+      "path": "train/Tomato leaf/stock-photo-leaves-of-tomato-plant-isolated-on-white-12085288.jpg",
+      "hash_hex": "6bb5c48b37d202a6"
+    },
+    {
+      "path": "train/Tomato leaf/stock-photo-tomato-leaf-isolated-on-white-background-580281301.jpg",
+      "hash_hex": "316c9cd34e2c3cb2"
+    },
+    {
+      "path": "train/Tomato leaf/stock-photo-tomato-leaves-close-up-macro-shot-isolated-on-white-background-78796204.jpg",
+      "hash_hex": "6e1ca40dd9e293b2"
+    },
+    {
+      "path": "train/Tomato leaf/stock-vector-set-of-vector-elements-for-your-design-red-ripe-tomatoes-with-water-drops-tomato-leaves-and-tomato-203297116.jpg",
+      "hash_hex": "3e5a9167e294b126"
+    },
+    {
+      "path": "train/Tomato leaf/tomato-leaf-20728368.jpg",
+      "hash_hex": "68bc966a85c363b4"
+    },
+    {
+      "path": "train/Tomato leaf/tomato-leaf-26180166.jpg",
+      "hash_hex": "2b94c16f96f04995"
+    },
+    {
+      "path": "train/Tomato leaf/tomato-leaf-6291945.jpg",
+      "hash_hex": "3732d14e8ccc9cd1"
+    },
+    {
+      "path": "train/Tomato leaf/tomato-leaf-6424287.jpg",
+      "hash_hex": "34339a9cc3cd3c19"
+    },
+    {
+      "path": "train/Tomato leaf/tomato-leaf-close-up.jpg",
+      "hash_hex": "35d265330543d99e"
+    },
+    {
+      "path": "train/Tomato leaf/tomato-leaf-isolated-white-34309524.jpg",
+      "hash_hex": "36b0d10f8ec66726"
+    },
+    {
+      "path": "train/Tomato leaf/tomato-leaf.jpg",
+      "hash_hex": "3c98c06f87e30f8c"
+    },
+    {
+      "path": "train/Tomato leaf/tomato-leaves-17427786.jpg",
+      "hash_hex": "7b2ec45ad0b119cc"
+    },
+    {
+      "path": "train/Tomato leaf/tomato-leaves-9025906.jpg",
+      "hash_hex": "6b6c83e31c98c6c5"
+    },
+    {
+      "path": "train/Tomato leaf/tomato-leaves.jpg",
+      "hash_hex": "299c3c612b6cb66c"
+    },
+    {
+      "path": "train/Tomato leaf/tomato-vine-ripe-leaves-isolated-against-white-34863029.jpg",
+      "hash_hex": "271fd0e2cd1932cc"
+    },
+    {
+      "path": "train/Tomato mold leaf/100_4542.jpg",
+      "hash_hex": "07c96d32df703524"
+    },
+    {
+      "path": "train/Tomato mold leaf/119B_Tom_Mold.jpg",
+      "hash_hex": "5d0c39d3255aad4c"
+    },
+    {
+      "path": "train/Tomato mold leaf/2195890.jpg",
+      "hash_hex": "07e637d321b144ab"
+    },
+    {
+      "path": "train/Tomato mold leaf/23600077_1572609202782510_2145699867_o.jpg",
+      "hash_hex": "00df3442de2d7371"
+    },
+    {
+      "path": "train/Tomato mold leaf/23601051_1572608349449262_2029169498_o.jpg",
+      "hash_hex": "44cabc252d0f2b97"
+    },
+    {
+      "path": "train/Tomato mold leaf/23633262_1572609386115825_1396180255_o.jpg",
+      "hash_hex": "72b8624678e639c3"
+    },
+    {
+      "path": "train/Tomato mold leaf/4118c92ffde66d327ee14e4023320bf7.jpg",
+      "hash_hex": "081b3786ce78e2d3"
+    },
+    {
+      "path": "train/Tomato mold leaf/5830204360_757cd7fdfc_z.jpg",
+      "hash_hex": "199c75f36623660c"
+    },
+    {
+      "path": "train/Tomato mold leaf/603-116-0.jpg",
+      "hash_hex": "4844379fdd44f603"
+    },
+    {
+      "path": "train/Tomato mold leaf/6032331.JPG.jpg",
+      "hash_hex": "03d1996446f3517d"
+    },
+    {
+      "path": "train/Tomato mold leaf/607-155-0.jpg",
+      "hash_hex": "09d23c3de362c746"
+    },
+    {
+      "path": "train/Tomato mold leaf/607-155-1.jpg",
+      "hash_hex": "6b807182667fb856"
+    },
+    {
+      "path": "train/Tomato mold leaf/8915974546_00664cefe3_z.jpg",
+      "hash_hex": "3bc2e0e1963c1f13"
+    },
+    {
+      "path": "train/Tomato mold leaf/ArticleImage.aspx?imgid=4987.jpg",
+      "hash_hex": "3772170e3d01478f"
+    },
+    {
+      "path": "train/Tomato mold leaf/B%29-Leafunsidecladosp-envez.jpg",
+      "hash_hex": "347aa0e1814b4fbb"
+    },
+    {
+      "path": "train/Tomato mold leaf/BlackLeafMold2.jpg",
+      "hash_hex": "54c9124f7983a5f1"
+    },
+    {
+      "path": "train/Tomato mold leaf/Botrytis-Tomato-Seedlings-2-copy-50QUALITY-17wck0d.jpg",
+      "hash_hex": "664aa3d53cd0d1c3"
+    },
+    {
+      "path": "train/Tomato mold leaf/DSCN2697.jpg",
+      "hash_hex": "48f375ecca103e0e"
+    },
+    {
+      "path": "train/Tomato mold leaf/Fig.%2015_opta.jpg",
+      "hash_hex": "57907b424e73e924"
+    },
+    {
+      "path": "train/Tomato mold leaf/Fig.%2016_opt.jpg",
+      "hash_hex": "5f33b565054cfc80"
+    },
+    {
+      "path": "train/Tomato mold leaf/GIVXB.jpg",
+      "hash_hex": "4b2a21ad59e58dd2"
+    },
+    {
+      "path": "train/Tomato mold leaf/HighTunnel_TLM5.jpg",
+      "hash_hex": "1e64397e6145e2e4"
+    },
+    {
+      "path": "train/Tomato mold leaf/HighTunnel_TLM6.jpg",
+      "hash_hex": "582631d27dd41a9d"
+    },
+    {
+      "path": "train/Tomato mold leaf/IMG_1261.jpg",
+      "hash_hex": "409b2f393f60e1c6"
+    },
+    {
+      "path": "train/Tomato mold leaf/IMG_7442%20resized_0.preview.jpg",
+      "hash_hex": "1e78dce4e1a78483"
+    },
+    {
+      "path": "train/Tomato mold leaf/Leaf+Mold+lower+leaf+surface+spores+%28conidia%29.jpg",
+      "hash_hex": "3bc59096e349cc3a"
+    },
+    {
+      "path": "train/Tomato mold leaf/Leaf+Mold+upper+leaf+surface.jpg",
+      "hash_hex": "7ee281a4af956a48"
+    },
+    {
+      "path": "train/Tomato mold leaf/Leaf+mold+tomato+%25282%2529.JPG.jpg",
+      "hash_hex": "412fb4052d83f379"
+    },
+    {
+      "path": "train/Tomato mold leaf/Leaf+mold+tomato+%25283%2529.JPG.jpg",
+      "hash_hex": "4c6c20fbf8033787"
+    },
+    {
+      "path": "train/Tomato mold leaf/Leaf-mold-caused-by-the-fungal-pathogen-Passalore-fulva-in-tomatoes.jpg",
+      "hash_hex": "0b2c39676427067f"
+    },
+    {
+      "path": "train/Tomato mold leaf/Leaf-mold-web.jpg",
+      "hash_hex": "534b2c2734356c7c"
+    },
+    {
+      "path": "train/Tomato mold leaf/Leaf-mold3.jpg",
+      "hash_hex": "78d63149161fc1ab"
+    },
+    {
+      "path": "train/Tomato mold leaf/OLU13.jpg",
+      "hash_hex": "05e56feb0b9584e0"
+    },
+    {
+      "path": "train/Tomato mold leaf/Ormvn.jpg",
+      "hash_hex": "25d71a594d3456e8"
+    },
+    {
+      "path": "train/Tomato mold leaf/P1020365.jpg",
+      "hash_hex": "5ea51c8ef0815ce9"
+    },
+    {
+      "path": "train/Tomato mold leaf/Problem-2a.jpg",
+      "hash_hex": "22a7aca7bca4e096"
+    },
+    {
+      "path": "train/Tomato mold leaf/Tomato%20greenhouse%20leaf%20edema%20and%20distortion2F.JPG.jpg",
+      "hash_hex": "3fe0845b6e38618e"
+    },
+    {
+      "path": "train/Tomato mold leaf/Tomato+leaf+mold.jpg",
+      "hash_hex": "40580716f0fa3ff4"
+    },
+    {
+      "path": "train/Tomato mold leaf/TomatoLeafMold1-50QUALITY-16lgkq6.jpg",
+      "hash_hex": "011df9e203878f9e"
+    },
+    {
+      "path": "train/Tomato mold leaf/TomatoLeafMold2-50QUALITY-1b89zfs.jpg",
+      "hash_hex": "06b86e437c4ff08c"
+    },
+    {
+      "path": "train/Tomato mold leaf/black%20leaf%20mold%20%283%29.JPG?itok=u5TDHCSM.jpg",
+      "hash_hex": "059b66436a6e31ae"
+    },
+    {
+      "path": "train/Tomato mold leaf/black%20leaf%20mold%20%284%29.JPG?itok=DIIUw9JU.jpg",
+      "hash_hex": "546f2b7235420fc5"
+    },
+    {
+      "path": "train/Tomato mold leaf/d-to-tylv-fo005-14496A31BE70553130A.jpg",
+      "hash_hex": "0eaf7d3261e864c4"
+    },
+    {
+      "path": "train/Tomato mold leaf/dscf2712.jpg",
+      "hash_hex": "530e69f2e043075f"
+    },
+    {
+      "path": "train/Tomato mold leaf/dscn6690.jpg",
+      "hash_hex": "55db60d2bdb31203"
+    },
+    {
+      "path": "train/Tomato mold leaf/gray-leaf-spot-300x225.jpg",
+      "hash_hex": "1f752782bcc144e5"
+    },
+    {
+      "path": "train/Tomato mold leaf/gray-mold-on-tomato-leaf.jpg",
+      "hash_hex": "5f0908780ffc01fe"
+    },
+    {
+      "path": "train/Tomato mold leaf/grey-mould-botrytis-cinerea-on-bottom-of-a-tomato-leaf-late-in-the-AFRDAN.jpg",
+      "hash_hex": "7f0e85ed5ee040c2"
+    },
+    {
+      "path": "train/Tomato mold leaf/image233.jpg",
+      "hash_hex": "30c79d074b989f89"
+    },
+    {
+      "path": "train/Tomato mold leaf/latest?cb=20100723105221.jpg",
+      "hash_hex": "599fc1611e4ae0ec"
+    },
+    {
+      "path": "train/Tomato mold leaf/leaf%2Binf%2B800%2B1.jpg",
+      "hash_hex": "38ec07b5dc789107"
+    },
+    {
+      "path": "train/Tomato mold leaf/leaf_mold1.jpg",
+      "hash_hex": "661559c9616a9b9a"
+    },
+    {
+      "path": "train/Tomato mold leaf/leaf_mold2.jpg",
+      "hash_hex": "6398a6f8fe80e0a5"
+    },
+    {
+      "path": "train/Tomato mold leaf/leaf_mold_nightshade1x500.jpg",
+      "hash_hex": "14d84f6b3e407a4b"
+    },
+    {
+      "path": "train/Tomato mold leaf/leaf_mold_nightshade2x500.jpg",
+      "hash_hex": "1d5a5e52380b694f"
+    },
+    {
+      "path": "train/Tomato mold leaf/leaf_mold_tomato1x1200.jpg",
+      "hash_hex": "40cc5b193a3dbd92"
+    },
+    {
+      "path": "train/Tomato mold leaf/leaf_mold_tomato2x1200.jpg",
+      "hash_hex": "79852982a93e39d5"
+    },
+    {
+      "path": "train/Tomato mold leaf/leaf_mold_tomato3x1200.jpg",
+      "hash_hex": "3fa841717469472d"
+    },
+    {
+      "path": "train/Tomato mold leaf/leaf_mold_tomato4x1200.jpg",
+      "hash_hex": "19886e247d417f6a"
+    },
+    {
+      "path": "train/Tomato mold leaf/leaf_mold_tomato5x1200.jpg",
+      "hash_hex": "15a47295091d1fde"
+    },
+    {
+      "path": "train/Tomato mold leaf/leaf_mold_tomato6x1200.jpg",
+      "hash_hex": "18ea8798c31697d6"
+    },
+    {
+      "path": "train/Tomato mold leaf/leaf_mold_tomato7x1200.jpg",
+      "hash_hex": "04417e597309e69f"
+    },
+    {
+      "path": "train/Tomato mold leaf/leafmold.jpg",
+      "hash_hex": "744b2ff3c852071a"
+    },
+    {
+      "path": "train/Tomato mold leaf/leafmoldtomato1.jpg",
+      "hash_hex": "13a9537469662fc2"
+    },
+    {
+      "path": "train/Tomato mold leaf/leafmoldtomato2.jpg",
+      "hash_hex": "4cad265a25644f6d"
+    },
+    {
+      "path": "train/Tomato mold leaf/pm3.jpg",
+      "hash_hex": "05bba9918bd994c9"
+    },
+    {
+      "path": "train/Tomato mold leaf/tdisease12.jpg",
+      "hash_hex": "330f8d52a6738d4a"
+    },
+    {
+      "path": "train/Tomato mold leaf/tdisease6.jpg",
+      "hash_hex": "51b618722f8fe162"
+    },
+    {
+      "path": "train/Tomato mold leaf/tdisease7.jpg",
+      "hash_hex": "513f1a4379e10d99"
+    },
+    {
+      "path": "train/Tomato mold leaf/tomato-gray-leaf-spot.jpg",
+      "hash_hex": "40ecb3d84c2eb5d2"
+    },
+    {
+      "path": "train/Tomato mold leaf/tomato-leaf-2.jpg",
+      "hash_hex": "14cd5e806e92cd5e"
+    },
+    {
+      "path": "train/Tomato mold leaf/tomato-leaf-mold-2.jpg",
+      "hash_hex": "0e5b7c382d737062"
+    },
+    {
+      "path": "train/Tomato mold leaf/tomato-leaf-mold-infection-on-a-leaf-top-and-underside-picture-id81781575?s=612x612.jpg",
+      "hash_hex": "438e6c2795d99ab0"
+    },
+    {
+      "path": "train/Tomato mold leaf/tomato-leaf-mold.jpg",
+      "hash_hex": "55d5b27622ca988d"
+    },
+    {
+      "path": "train/Tomato mold leaf/tomato.jpg",
+      "hash_hex": "2cda3fc2cb34ca48"
+    },
+    {
+      "path": "train/Tomato mold leaf/tomato_Leaf-roll-physiological-7059-SLoewen_thm.jpg",
+      "hash_hex": "6ed83949ba0e7912"
+    },
+    {
+      "path": "train/Tomato mold leaf/tomato_fulvia.jpg",
+      "hash_hex": "56252a55163d6b8e"
+    },
+    {
+      "path": "train/Tomato mold leaf/tomato_fulvia2.jpg",
+      "hash_hex": "0a7d2b747fe0a282"
+    },
+    {
+      "path": "train/Tomato mold leaf/tomato_leaf-mold_01_zoom.jpg",
+      "hash_hex": "0407739b788cce67"
+    },
+    {
+      "path": "train/Tomato mold leaf/tomato_leaf-mold_02_zoom.jpg",
+      "hash_hex": "0e0d78f686f29899"
+    },
+    {
+      "path": "train/Tomato mold leaf/tomato_leaf-mold_03_zoom.jpg",
+      "hash_hex": "570b7ff438c09581"
+    },
+    {
+      "path": "train/Tomato mold leaf/tomato_leaf-mold_04_zoom.jpg",
+      "hash_hex": "149b25b8710e7dd1"
+    },
+    {
+      "path": "train/Tomato mold leaf/tomato_plants_1_original.JPG?1407178095.jpg",
+      "hash_hex": "3f8172d9a741d512"
+    },
+    {
+      "path": "train/Tomato mold leaf/top-leaf-mold-Fulva-fulvea-WN.jpg",
+      "hash_hex": "47ce326d94a13353"
+    },
+    {
+      "path": "train/Tomato mold leaf/tylc.jpg",
+      "hash_hex": "225dfb240df76409"
+    }
+  ]
+}

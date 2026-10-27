@@ -7,6 +7,7 @@ import {
   StyleSheet,
   Text,
   View,
+  Share,
 } from 'react-native';
 import {
   SafeAreaProvider,
@@ -22,11 +23,22 @@ import NativePhotoProcessor from './specs/NativePhotoProcessor';
 import {
   testPhotoInference,
   testPhotoCorners,
+  testPhotoInput224,
 } from './testPhotoInference';
+import {
+  recognizeLeaf,
+  benchmarkFullPhoto,
+  benchmarkFirstModelLoad,
+  LeafRecognitionResult,
+} from './recognizeLeaf';
+import { benchmarkModel } from './benchmarkModels';
 
 function App() {
   const [photo, setPhoto] = useState<Asset | null>(null);
   const [busy, setBusy] = useState(false);
+  const [recognitionResult, setRecognitionResult] =
+    useState<LeafRecognitionResult | null>(null);
+  const [showResearchTools, setShowResearchTools] = useState(false);
 
   async function selectPhoto(source: 'camera' | 'gallery') {
     if (busy) {
@@ -42,7 +54,7 @@ function App() {
             mediaType: 'photo',
             cameraType: 'back',
             quality: 1,
-            saveToPhotos: false,
+            saveToPhotos: true,
             includeBase64: false,
           })
           : await launchImageLibrary({
@@ -71,6 +83,7 @@ function App() {
         return;
       }
 
+      setRecognitionResult(null);
       setPhoto(selectedPhoto);
     } catch (error) {
       Alert.alert(
@@ -107,10 +120,19 @@ function App() {
             />
           </View>
 
-          {busy && <Text style={styles.note}>Отримання фото…</Text>}
+          {busy && <Text style={styles.note}>Виконується обробка…</Text>}
 
           {photo?.uri ? (
             <View style={styles.preview}>
+              <Text selectable style={styles.note}>
+                {`Файл: ${photo.fileName ?? 'невідомо'}\n`}
+                {`Розмір: ${photo.width ?? '?'} × ${photo.height ?? '?'} пікселів\n`}
+                {`Обсяг: ${typeof photo.fileSize === 'number'
+                  ? `${photo.fileSize} байтів`
+                  : 'невідомо'
+                  }\n`}
+                {`Тип: ${photo.type ?? 'невідомо'}`}
+              </Text>
               <Image
                 source={{ uri: photo.uri }}
                 style={styles.image}
@@ -121,7 +143,10 @@ function App() {
               />
               <Button
                 title="Прибрати фото"
-                onPress={() => setPhoto(null)}
+                onPress={() => {
+                  setPhoto(null);
+                  setRecognitionResult(null);
+                }}
                 disabled={busy}
                 color="#666666"
               />
@@ -132,23 +157,9 @@ function App() {
             </View>
           )}
 
+
           <Button
-            title="Перевірити Android-модуль"
-            color="#247044"
-            onPress={async () => {
-              try {
-                const message = await NativePhotoProcessor.ping();
-                Alert.alert('Успішно', message);
-              } catch (error) {
-                Alert.alert(
-                  'Помилка',
-                  error instanceof Error ? error.message : String(error),
-                );
-              }
-            }}
-          />
-          <Button
-            title="Перевірити фото через TFLite"
+            title="Розпізнати листок"
             color="#247044"
             disabled={busy || !photo?.uri}
             onPress={async () => {
@@ -161,11 +172,12 @@ function App() {
               setBusy(true);
 
               try {
-                const report = await testPhotoInference(uri);
-                Alert.alert('Результат перевірки фото', report);
+                setRecognitionResult(null);
+                const report = await recognizeLeaf(uri);
+                setRecognitionResult(report);
               } catch (error) {
                 Alert.alert(
-                  'Помилка',
+                  'Помилка розпізнавання',
                   error instanceof Error ? error.message : String(error),
                 );
               } finally {
@@ -173,35 +185,247 @@ function App() {
               }
             }}
           />
+          {recognitionResult !== null && (
+            <View style={styles.resultCard}>
+              <Text style={styles.resultTitle}>Прогноз моделі</Text>
+
+              <Text style={styles.note}>Культура</Text>
+              <Text style={styles.resultTitle}>
+                {recognitionResult.prediction.crop}
+              </Text>
+
+              <Text style={styles.note}>Стан</Text>
+              <Text style={styles.resultText}>
+                {recognitionResult.prediction.condition}
+              </Text>
+
+              <Text style={styles.resultText}>
+                Оцінка впевненості:{' '}
+                {(recognitionResult.prediction.probability * 100).toFixed(2)}%
+              </Text>
+
+              <Text style={styles.note}>
+                Це оцінка для пари «культура та стан» серед підтримуваних
+                класів, а не гарантія правильності чи відсоток ураження листка.
+              </Text>
+
+              <Text style={styles.resultTitle}>Інші варіанти моделі</Text>
+
+              {recognitionResult.alternatives.map(item => (
+                <Text key={item.classId} style={styles.resultText}>
+                  {item.crop} — {item.condition}
+                  {'\n'}
+                  {(item.probability * 100).toFixed(2)}%
+                </Text>
+              ))}
+
+              <Text style={styles.note}>
+                Результат не є підтвердженим діагнозом. Застосунок підтримує
+                визначені класи яблуні, перцю й томату та не перевіряє,
+                чи є на фотографії листок.
+              </Text>
+            </View>
+          )}
           <Button
-            title="Перевірити кути тестової картинки"
-            color="#247044"
-            disabled={busy || !photo?.uri}
-            onPress={async () => {
-              const uri = photo?.uri;
-
-              if (!uri || busy) {
-                return;
-              }
-
-              setBusy(true);
-
-              try {
-                const report = await testPhotoCorners(uri);
-                Alert.alert('Перевірка кутів', report);
-              } catch (error) {
-                Alert.alert(
-                  'Помилка',
-                  error instanceof Error ? error.message : String(error),
-                );
-              } finally {
-                setBusy(false);
-              }
-            }}
+            title={
+              showResearchTools
+                ? 'Приховати дослідницькі інструменти'
+                : 'Дослідницькі інструменти'
+            }
+            color="#59665C"
+            disabled={busy}
+            onPress={() => setShowResearchTools(value => !value)}
           />
-          <TfliteTest />
+
+          {showResearchTools && (
+            <View style={styles.researchTools}>
+              {recognitionResult !== null && (
+                <View style={styles.resultCard}>
+                  <Text style={styles.resultTitle}>Останнє розпізнавання</Text>
+                  <Text selectable style={styles.note}>
+                    {recognitionResult.modelName}
+                    {'\n\n'}
+                    {recognitionResult.timingReport}
+                  </Text>
+                </View>
+              )}
+              <Button
+                title="Перевірити Android-модуль"
+                color="#247044"
+                onPress={async () => {
+                  try {
+                    const message = await NativePhotoProcessor.ping();
+                    Alert.alert('Успішно', message);
+                  } catch (error) {
+                    Alert.alert(
+                      'Помилка',
+                      error instanceof Error ? error.message : String(error),
+                    );
+                  }
+                }}
+              />
+              <Button
+                title="Перевірити фото через TFLite"
+                color="#247044"
+                disabled={busy || !photo?.uri}
+                onPress={async () => {
+                  const uri = photo?.uri;
+
+                  if (!uri || busy) {
+                    return;
+                  }
+
+                  setBusy(true);
+
+                  try {
+                    const report = await testPhotoInference(uri);
+                    Alert.alert('Результат перевірки фото', report);
+                  } catch (error) {
+                    Alert.alert(
+                      'Помилка',
+                      error instanceof Error ? error.message : String(error),
+                    );
+                  } finally {
+                    setBusy(false);
+                  }
+                }}
+              />
+              <Button
+                title="Перевірити кути тестової картинки"
+                color="#247044"
+                disabled={busy || !photo?.uri}
+                onPress={async () => {
+                  const uri = photo?.uri;
+
+                  if (!uri || busy) {
+                    return;
+                  }
+
+                  setBusy(true);
+
+                  try {
+                    const report = await testPhotoCorners(uri);
+                    Alert.alert('Перевірка кутів', report);
+                  } catch (error) {
+                    Alert.alert(
+                      'Помилка',
+                      error instanceof Error ? error.message : String(error),
+                    );
+                  } finally {
+                    setBusy(false);
+                  }
+                }}
+              />
+              <Button
+                title="Перевірити RGB 224×224"
+                color="#247044"
+                disabled={busy || !photo?.uri}
+                onPress={async () => {
+                  const uri = photo?.uri;
+
+                  if (!uri || busy) {
+                    return;
+                  }
+
+                  setBusy(true);
+
+                  try {
+                    const report = await testPhotoInput224(uri);
+                    Alert.alert('Перевірка входу моделі', report);
+                  } catch (error) {
+                    Alert.alert(
+                      'Помилка',
+                      error instanceof Error ? error.message : String(error),
+                    );
+                  } finally {
+                    setBusy(false);
+                  }
+                }}
+              />
+              <Button
+                title="Виміряти завантаження моделі"
+                color="#247044"
+                disabled={busy}
+                onPress={async () => {
+                  if (busy) {
+                    return;
+                  }
+
+                  setBusy(true);
+
+                  try {
+                    const result = await benchmarkFirstModelLoad();
+
+                    Alert.alert('Завантаження моделі', result.summary, [
+                      { text: 'Закрити', style: 'cancel' },
+                      {
+                        text: 'Поділитися JSON',
+                        onPress: () => {
+                          Share.share({ message: result.json }).catch(
+                            (error: unknown) => {
+                              Alert.alert(
+                                'Помилка поширення',
+                                error instanceof Error ? error.message : String(error),
+                              );
+                            },
+                          );
+                        },
+                      },
+                    ]);
+                  } catch (error: unknown) {
+                    Alert.alert(
+                      'Вимірювання не виконано',
+                      error instanceof Error ? error.message : String(error),
+                    );
+                  } finally {
+                    setBusy(false);
+                  }
+                }}
+              />
+              <Button
+                title="Виміряти повну обробку фото"
+                color="#247044"
+                disabled={busy || !photo?.uri}
+                onPress={async () => {
+                  const uri = photo?.uri;
+
+                  if (!uri || busy) {
+                    return;
+                  }
+
+                  setBusy(true);
+
+                  try {
+                    const result = await benchmarkFullPhoto(uri);
+
+                    Alert.alert('Вимірювання інференсу', result.summary, [
+                      { text: 'Закрити', style: 'cancel' },
+                      {
+                        text: 'Поділитися JSON',
+                        onPress: () => {
+                          Share.share({ message: result.json }).catch((error: unknown) => {
+                            Alert.alert(
+                              'Не вдалося передати результати',
+                              error instanceof Error ? error.message : String(error),
+                            );
+                          });
+                        },
+                      },
+                    ]);
+                  } catch (error) {
+                    Alert.alert(
+                      'Помилка',
+                      error instanceof Error ? error.message : String(error),
+                    );
+                  } finally {
+                    setBusy(false);
+                  }
+                }}
+              />
+              <TfliteTest />   </View>
+          )}
           <Text style={styles.note}>
-            Розпізнавання ще не підключено.
+            Підтримувані культури: яблуня, перець і томат.
           </Text>
         </ScrollView>
       </SafeAreaView>
@@ -251,6 +475,30 @@ const styles = StyleSheet.create({
     fontSize: 14,
     lineHeight: 21,
     color: '#59665C',
+  },
+  resultCard: {
+    padding: 18,
+    gap: 12,
+    backgroundColor: '#FFFFFF',
+    borderRadius: 16,
+    borderWidth: 1,
+    borderColor: '#D5E3D5',
+  },
+  resultTitle: {
+    fontSize: 20,
+    fontWeight: '700',
+    color: '#193D28',
+  },
+  resultText: {
+    fontSize: 16,
+    lineHeight: 25,
+    color: '#37463C',
+  },
+  researchTools: {
+    gap: 16,
+    paddingTop: 16,
+    borderTopWidth: 1,
+    borderTopColor: '#D5E3D5',
   },
 });
 
